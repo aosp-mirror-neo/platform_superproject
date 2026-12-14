@@ -774,7 +774,7 @@
 	path = external/fonttools
 	url = ../external/fonttools
 [submodule "platform/external/freetype"]
-	branch = android12-dev
+	branch = android12-hostruntime-dev
 	path = external/freetype
 	url = ../external/freetype
 [submodule "platform/external/fsck_msdos"]

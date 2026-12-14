@@ -1,1047 +1,1047 @@
-/device/amlogic/yukawa yukawa pdk device
-/device/amlogic/yukawa-kernel yukawa pdk device
-/device/common pdk-cw-fs pdk
-/device/generic/arm64 pdk
-/device/generic/armv7-a-neon pdk
-/device/generic/art pdk
-/device/generic/car pdk
-/device/generic/common pdk
-/device/generic/goldfish pdk
-/device/generic/goldfish-opengl pdk
-/device/generic/mini-emulator-arm64 pdk
-/device/generic/mini-emulator-armv7-a-neon pdk
-/device/generic/mini-emulator-x86 pdk
-/device/generic/mini-emulator-x86_64 pdk
-/device/generic/opengl-transport pdk
-/device/generic/qemu pdk
-/device/generic/trusty pdk
-/device/generic/uml pdk device
-/device/generic/vulkan-cereal pdk
-/device/generic/x86 pdk
-/device/generic/x86_64 pdk
-/device/google/atv broadcom_pdk generic_fs pdk device
-/device/google/barbet barbet device
-/device/google/barbet-kernel barbet device
-/device/google/barbet-sepolicy barbet device
-/device/google/bonito bonito device
-/device/google/bonito-kernel bonito device
-/device/google/bonito-sepolicy bonito device
-/device/google/bramble bramble device
-/device/google/bramble-sepolicy bramble device
-/device/google/contexthub pdk device
-/device/google/coral generic_fs coral device
-/device/google/coral-kernel generic_fs coral device
-/device/google/coral-sepolicy generic_fs coral device
-/device/google/crosshatch crosshatch generic_fs device
-/device/google/crosshatch-kernel crosshatch generic_fs device
-/device/google/crosshatch-sepolicy crosshatch generic_fs device
-/device/google/cuttlefish pdk device
-/device/google/cuttlefish_prebuilts pdk device
-/device/google/fuchsia device
-/device/google/redbull redbull device
-/device/google/redbull-kernel bramble redfin device
-/device/google/redbull-sepolicy redbull device
-/device/google/redfin redfin device
-/device/google/redfin-sepolicy redfin device
-/device/google/sunfish sunfish device
-/device/google/sunfish-kernel sunfish device
-/device/google/sunfish-sepolicy sunfish device
-/device/google/trout pdk trout device gull
-/device/google/vrservices pdk
-/device/google_car pdk
-/device/linaro/dragonboard dragonboard pdk device
-/device/linaro/dragonboard-kernel dragonboard pdk device
-/device/linaro/hikey hikey pdk device
-/device/linaro/hikey-kernel hikey pdk device
-/device/linaro/poplar poplar pdk device
-/device/linaro/poplar-kernel poplar pdk device
-/device/mediatek/wembley-sepolicy device
-/device/sample pdk
-/device/ti/beagle_x15 pdk beagle_x15 device
-/device/ti/beagle_x15-kernel pdk beagle_x15 device
-/kernel/configs vts pdk
-/kernel/prebuilts/4.19/arm64 pdk
-/kernel/prebuilts/5.10/arm64 pdk
-/kernel/prebuilts/5.10/x86_64 pdk
-/kernel/prebuilts/5.4/arm64 pdk
-/kernel/prebuilts/5.4/x86_64 pdk
-/kernel/prebuilts/common-modules/virtual-device/4.19/arm64 pdk
-/kernel/prebuilts/common-modules/virtual-device/4.19/x86-64 pdk
-/kernel/prebuilts/common-modules/virtual-device/5.10/arm64 pdk
-/kernel/prebuilts/common-modules/virtual-device/5.10/x86-64 pdk
-/kernel/prebuilts/common-modules/virtual-device/5.4/arm64 pdk
-/kernel/prebuilts/common-modules/virtual-device/5.4/x86-64 pdk
-/kernel/prebuilts/common-modules/virtual-device/mainline/arm64 pdk
-/kernel/prebuilts/common-modules/virtual-device/mainline/x86-64 pdk
-/kernel/prebuilts/mainline/arm64 pdk
-/kernel/tests vts pdk
-/art pdk
-/bionic pdk
-/bootable/libbootloader vts pdk
-/bootable/recovery pdk
-/build/make pdk
-/build/bazel pdk
-/build/blueprint tradefed pdk
-/build/pesto pdk
-/build/soong tradefed pdk
-/cts pdk-fs cts pdk-cw-fs
-/dalvik pdk-fs pdk-cw-fs
-/developers/build developers pdk
-/developers/demos developers
-/developers/samples/android developers
-/development pdk-fs pdk-cw-fs developers
-/external/FP16 pdk
-/external/FXdiv pdk
-/external/ImageMagick pdk
-/external/OpenCL-CTS
-/external/OpenCSD pdk
-/external/Reactive-Extensions/RxCpp pdk
-/external/XNNPACK pdk
-/external/aac pdk
-/external/abseil-cpp pdk
-/external/adhd pdk
-/external/adt-infra pdk-fs notdefault adt-infra
-/external/android-clat pdk
-/external/androidplot pdk
-/external/angle pdk
-/external/ant-glob pdk
-/external/antlr pdk
-/external/apache-commons-bcel pdk
-/external/apache-commons-compress pdk
-/external/apache-commons-math pdk
-/external/apache-harmony pdk
-/external/apache-http pdk
-/external/apache-xml pdk
-/external/arm-neon-tests vendor
-/external/arm-optimized-routines pdk
-/external/arm-trusted-firmware pdk
-/external/auto pdk
-/external/autotest pdk-fs
-/external/avb pdk
-/external/bazelbuild-rules_android pdk
-/external/bc pdk
-/external/bcc pdk
-/external/blktrace pdk
-/external/boringssl pdk
-/external/bouncycastle pdk
-/external/brotli pdk
-/external/bsdiff pdk
-/external/bzip2 pdk
-/external/caliper pdk
-/external/capstone pdk
-/external/catch2 pdk
-/external/cblas pdk
-/external/cbor-java pdk
-/external/chromium-trace pdk
-/external/chromium-webview pdk
-/external/clang pdk
-/external/cldr pdk
-/external/cn-cbor pdk
-/external/compiler-rt pdk
-/external/connectedappssdk pdk
-/external/conscrypt pdk
-/external/cpu_features pdk
-/external/cpuinfo pdk
-/external/crcalc pdk
-/external/cros/system_api pdk
-/external/crosvm pdk
-/external/curl pdk
-/external/dagger2 pdk
-/external/deqp pdk-fs
-/external/deqp-deps/SPIRV-Headers pdk-fs
-/external/deqp-deps/SPIRV-Tools pdk-fs
-/external/deqp-deps/amber pdk-fs
-/external/deqp-deps/glslang pdk-fs
-/external/desugar pdk
-/external/dexmaker pdk
-/external/dlmalloc pdk
-/external/dng_sdk pdk
-/external/dnsmasq pdk
-/external/doclava pdk
-/external/dokka pdk
-/external/downloader pdk
-/external/drm_hwcomposer pdk-fs drm_hwcomposer
-/external/drrickorang pdk
-/external/dtc pdk
-/external/dynamic_depth pdk
-/external/e2fsprogs pdk
-/external/easymock pdk
-/external/eigen pdk
-/external/elfutils pdk
-/external/emma pdk
-/external/erofs-utils pdk
-/external/error_prone pdk
-/external/escapevelocity pdk
-/external/ethtool pdk
-/external/exoplayer pdk
-/external/expat pdk
-/external/f2fs-tools pdk
-/external/fastrpc pdk
-/external/fdlibm pdk
-/external/fec pdk
-/external/fft2d pdk
-/external/firebase-messaging pdk
-/external/flac pdk
-/external/flatbuffers pdk
-/external/fmtlib pdk
-/external/fonttools pdk
-/external/freetype pdk
-/external/fsck_msdos pdk
-/external/fsverity-utils pdk
-/external/gemmlowp pdk
-/external/geojson-jackson pdk
-/external/geonames pdk
-/external/gflags pdk
-/external/giflib pdk qcom_msm8x26
-/external/glide pdk
-/external/golang-protobuf pdk
-/external/google-benchmark pdk
-/external/google-breakpad pdk-fs
-/external/google-fonts/arbutus-slab pdk
-/external/google-fonts/arvo pdk
-/external/google-fonts/barlow pdk
-/external/google-fonts/big-shoulders-text pdk
-/external/google-fonts/carrois-gothic-sc pdk
-/external/google-fonts/coming-soon pdk
-/external/google-fonts/cutive-mono pdk
-/external/google-fonts/dancing-script pdk
-/external/google-fonts/fraunces pdk
-/external/google-fonts/karla pdk
-/external/google-fonts/lato pdk
-/external/google-fonts/lustria pdk
-/external/google-fonts/rubik pdk
-/external/google-fonts/source-sans-pro pdk
-/external/google-fonts/zilla-slab pdk
-/external/google-fruit pdk
-/external/google-java-format pdk
-/external/google-styleguide pdk
-/external/googletest pdk
-/external/gptfdisk pdk
-/external/grpc-grpc tradefed pdk
-/external/grpc-grpc-java tradefed pdk
-/external/guava pdk
-/external/guice pdk
-/external/gwp_asan pdk
-/external/hamcrest pdk
-/external/harfbuzz_ng pdk qcom_msm8x26
-/external/hyphenation-patterns pdk
-/external/icing pdk
-/external/icu pdk
-/external/igt-gpu-tools pdk
-/external/image_io pdk
-/external/ims pdk
-/external/iperf3 pdk
-/external/iproute2 pdk
-/external/ipsec-tools pdk
-/external/iptables pdk
-/external/iputils pdk
-/external/iw pdk
-/external/jackson-annotations pdk
-/external/jackson-core pdk
-/external/jackson-databind pdk
-/external/jacoco pdk
-/external/jarjar pdk
-/external/javaparser pdk
-/external/javapoet pdk
-/external/javasqlite pdk
-/external/javassist pdk
-/external/jcommander pdk
-/external/jdiff pdk
-/external/jemalloc_new pdk
-/external/jimfs pdk
-/external/jline pdk-fs tradefed pdk
-/external/jsilver pdk
-/external/jsmn pdk
-/external/jsoncpp pdk
-/external/jsr305 pdk
-/external/jsr330 pdk
-/external/junit pdk
-/external/junit-params pdk
-/external/kernel-headers pdk
-/external/kmod pdk
-/external/kotlinc pdk
-/external/kotlinx.atomicfu pdk
-/external/kotlinx.coroutines pdk
-/external/kotlinx.metadata pdk
-/external/ksoap2 pdk
-/external/libabigail pdk
-/external/libaom pdk
-/external/libavc pdk
-/external/libbackup pdk
-/external/libbrillo pdk
-/external/libcap pdk
-/external/libcap-ng pdk
-/external/libchrome pdk
-/external/libchromeos-rs pdk
-/external/libcppbor pdk
-/external/libcups pdk-fs pdk-cw-fs
-/external/libcxx pdk
-/external/libcxxabi pdk
-/external/libdivsufsort pdk
-/external/libdrm pdk
-/external/libepoxy pdk
-/external/libese pdk
-/external/libevent pdk
-/external/libexif pdk
-/external/libffi pdk
-/external/libfuse pdk
-/external/libgav1 pdk
-/external/libgsm pdk
-/external/libhevc pdk
-/external/libiio pdk
-/external/libjpeg-turbo pdk
-/external/libkmsxx pdk
-/external/libldac pdk
-/external/libmpeg2 pdk
-/external/libnetfilter_conntrack pdk
-/external/libnfnetlink pdk
-/external/libnl pdk
-/external/libogg pdk
-/external/libopus pdk
-/external/libpcap pdk
-/external/libphonenumber pdk
-/external/libpng pdk
-/external/libprotobuf-mutator pdk
-/external/libsrtp2 pdk
-/external/libtextclassifier pdk
-/external/libusb pdk
-/external/libutf pdk
-/external/libvpx pdk
-/external/libwebm pdk
-/external/libwebsockets pdk
-/external/libxaac pdk
-/external/libxkbcommon pdk
-/external/libxml2 pdk libxml2
-/external/libyuv libyuv pdk
-/external/linux-kselftest vts pdk
-/external/llvm pdk
-/external/lmfit pdk
-/external/lottie pdk
-/external/ltp vts pdk
-/external/lua pdk
-/external/lz4 pdk
-/external/lzma pdk
-/external/marisa-trie pdk
-/external/markdown pdk
-/external/mdnsresponder pdk
-/external/mesa3d pdk-fs pdk-cw-fs
-/external/mime-support pdk
-/external/minigbm pdk
-/external/minijail pdk
-/external/mksh pdk
-/external/mockftpserver pdk
-/external/mockito pdk
-/external/mockwebserver pdk
-/external/modp_b64 pdk
-/external/mp4parser pdk
-/external/ms-tpm-20-ref pdk
-/external/mtools pdk
-/external/mtpd pdk
-/external/nanohttpd pdk
-/external/nanopb-c pdk
-/external/naver-fonts pdk
-/external/neon_2_sse pdk
-/external/neven pdk
-/external/newfs_msdos pdk
-/external/nist-pkits pdk
-/external/nist-sip pdk
-/external/nos/host/generic pdk
-/external/noto-fonts pdk
-/external/oauth pdk
-/external/objenesis pdk
-/external/oboe pdk
-/external/oj-libjdwp pdk
-/external/okhttp pdk
-/external/okhttp4 pdk
-/external/okio pdk
-/external/one-true-awk pdk
-/external/opencensus-java tradefed pdk
-/external/openscreen pdk
-/external/openssh pdk
-/external/oss-fuzz pdk
-/external/owasp/sanitizer pdk
-/external/parameter-framework pdk
-/external/pcre pdk
-/external/pdfium pdk
-/external/perfetto pdk
-/external/pffft pdk
-/external/piex pdk
-/external/pigweed pdk
-/external/ply pdk
-/external/ppp pdk
-/external/proguard pdk
-/external/protobuf pdk
-/external/psimd pdk
-/external/pthreadpool pdk
-/external/puffin pdk
-/external/python/apitools pdk
-/external/python/asn1crypto pdk
-/external/python/cffi pdk
-/external/python/cpython2 pdk
-/external/python/cpython3 pdk
-/external/python/cryptography pdk
-/external/python/dateutil pdk
-/external/python/enum34 vts pdk
-/external/python/funcsigs pdk
-/external/python/futures vts pdk
-/external/python/google-api-python-client vts pdk
-/external/python/httplib2 vts pdk
-/external/python/ipaddress pdk
-/external/python/jinja pdk
-/external/python/markupsafe pdk
-/external/python/mock pdk
-/external/python/oauth2client vts pdk
-/external/python/parse_type vts pdk
-/external/python/pyasn1 vts pdk
-/external/python/pyasn1-modules vts pdk
-/external/python/pybind11 pdk
-/external/python/pycparser pdk
-/external/python/pyfakefs pdk
-/external/python/pyopenssl pdk
-/external/python/rsa vts pdk
-/external/python/setuptools vts pdk
-/external/python/six vts pdk
-/external/python/uritemplates vts pdk
-/external/rappor pdk
-/external/replicaisland pdk
-/external/rmi4utils pdk
-/external/rnnoise pdk
-/external/robolectric-shadows pdk-fs pdk-cw-fs
-/external/roboto-fonts pdk
-/external/rootdev pdk
-/external/rust/crates/ahash pdk
-/external/rust/crates/aho-corasick pdk
-/external/rust/crates/android_log-sys pdk
-/external/rust/crates/android_logger pdk
-/external/rust/crates/anyhow pdk
-/external/rust/crates/arbitrary pdk
-/external/rust/crates/async-stream pdk
-/external/rust/crates/async-stream-impl pdk
-/external/rust/crates/async-task pdk
-/external/rust/crates/async-trait pdk
-/external/rust/crates/atty pdk
-/external/rust/crates/bencher pdk
-/external/rust/crates/bindgen pdk
-/external/rust/crates/bitflags pdk
-/external/rust/crates/bstr pdk
-/external/rust/crates/byteorder pdk
-/external/rust/crates/bytes pdk
-/external/rust/crates/cast pdk
-/external/rust/crates/cexpr pdk
-/external/rust/crates/cfg-if pdk
-/external/rust/crates/chrono pdk
-/external/rust/crates/clang-sys pdk
-/external/rust/crates/clap pdk
-/external/rust/crates/codespan-reporting pdk
-/external/rust/crates/crc32fast pdk
-/external/rust/crates/criterion pdk
-/external/rust/crates/criterion-plot pdk
-/external/rust/crates/crossbeam-channel pdk
-/external/rust/crates/crossbeam-deque pdk
-/external/rust/crates/crossbeam-epoch pdk
-/external/rust/crates/crossbeam-utils pdk
-/external/rust/crates/csv pdk
-/external/rust/crates/csv-core pdk
-/external/rust/crates/derive_arbitrary pdk
-/external/rust/crates/downcast-rs pdk
-/external/rust/crates/either pdk
-/external/rust/crates/env_logger pdk
-/external/rust/crates/fallible-iterator pdk
-/external/rust/crates/fallible-streaming-iterator pdk
-/external/rust/crates/flate2 pdk
-/external/rust/crates/fnv pdk
-/external/rust/crates/form_urlencoded pdk
-/external/rust/crates/futures pdk
-/external/rust/crates/futures-channel pdk
-/external/rust/crates/futures-core pdk
-/external/rust/crates/futures-executor pdk
-/external/rust/crates/futures-io pdk
-/external/rust/crates/futures-macro pdk
-/external/rust/crates/futures-sink pdk
-/external/rust/crates/futures-task pdk
-/external/rust/crates/futures-util pdk
-/external/rust/crates/gdbstub pdk
-/external/rust/crates/getrandom pdk
-/external/rust/crates/glob pdk
-/external/rust/crates/grpcio pdk
-/external/rust/crates/grpcio-compiler pdk
-/external/rust/crates/grpcio-sys pdk
-/external/rust/crates/half pdk
-/external/rust/crates/hashbrown pdk
-/external/rust/crates/hashlink pdk
-/external/rust/crates/heck pdk
-/external/rust/crates/idna pdk
-/external/rust/crates/instant pdk
-/external/rust/crates/intrusive-collections pdk
-/external/rust/crates/itertools pdk
-/external/rust/crates/itoa pdk
-/external/rust/crates/lazy_static pdk
-/external/rust/crates/lazycell pdk
-/external/rust/crates/libc pdk
-/external/rust/crates/libfuzzer-sys pdk
-/external/rust/crates/libloading pdk
-/external/rust/crates/libm pdk
-/external/rust/crates/libsqlite3-sys pdk
-/external/rust/crates/libz-sys pdk
-/external/rust/crates/linked-hash-map pdk
-/external/rust/crates/lock_api pdk
-/external/rust/crates/log pdk
-/external/rust/crates/lru-cache pdk
-/external/rust/crates/macaddr pdk
-/external/rust/crates/managed pdk
-/external/rust/crates/matches pdk
-/external/rust/crates/memchr pdk
-/external/rust/crates/memoffset pdk
-/external/rust/crates/mio pdk
-/external/rust/crates/nix pdk
-/external/rust/crates/no-panic pdk
-/external/rust/crates/nom pdk
-/external/rust/crates/num-derive pdk
-/external/rust/crates/num-integer pdk
-/external/rust/crates/num-traits pdk
-/external/rust/crates/num_cpus pdk
-/external/rust/crates/once_cell pdk
-/external/rust/crates/oorandom pdk
-/external/rust/crates/parking_lot pdk
-/external/rust/crates/parking_lot_core pdk
-/external/rust/crates/paste pdk
-/external/rust/crates/peeking_take_while pdk
-/external/rust/crates/percent-encoding pdk
-/external/rust/crates/pin-project pdk
-/external/rust/crates/pin-project-internal pdk
-/external/rust/crates/pin-project-lite pdk
-/external/rust/crates/pin-utils pdk
-/external/rust/crates/plotters pdk
-/external/rust/crates/plotters-backend pdk
-/external/rust/crates/plotters-svg pdk
-/external/rust/crates/ppv-lite86 pdk
-/external/rust/crates/proc-macro-error pdk
-/external/rust/crates/proc-macro-error-attr pdk
-/external/rust/crates/proc-macro-hack pdk
-/external/rust/crates/proc-macro-nested pdk
-/external/rust/crates/proc-macro2 pdk
-/external/rust/crates/protobuf pdk
-/external/rust/crates/protobuf-codegen pdk
-/external/rust/crates/quiche pdk
-/external/rust/crates/quote pdk
-/external/rust/crates/rand pdk
-/external/rust/crates/rand_chacha pdk
-/external/rust/crates/rand_core pdk
-/external/rust/crates/rand_xorshift pdk
-/external/rust/crates/rayon pdk
-/external/rust/crates/rayon-core pdk
-/external/rust/crates/regex pdk
-/external/rust/crates/regex-automata pdk
-/external/rust/crates/regex-syntax pdk
-/external/rust/crates/remain pdk
-/external/rust/crates/ring pdk
-/external/rust/crates/rusqlite pdk
-/external/rust/crates/rustc-hash pdk
-/external/rust/crates/rustversion pdk
-/external/rust/crates/ryu pdk
-/external/rust/crates/same-file pdk
-/external/rust/crates/scopeguard pdk
-/external/rust/crates/serde pdk
-/external/rust/crates/serde_cbor pdk
-/external/rust/crates/serde_derive pdk
-/external/rust/crates/serde_json pdk
-/external/rust/crates/serde_test pdk
-/external/rust/crates/shared_child pdk
-/external/rust/crates/shlex pdk
-/external/rust/crates/slab pdk
-/external/rust/crates/smallvec pdk
-/external/rust/crates/spin pdk
-/external/rust/crates/structopt pdk
-/external/rust/crates/structopt-derive pdk
-/external/rust/crates/syn pdk
-/external/rust/crates/syn-mid pdk
-/external/rust/crates/termcolor pdk
-/external/rust/crates/textwrap pdk
-/external/rust/crates/thiserror pdk
-/external/rust/crates/thiserror-impl pdk
-/external/rust/crates/thread_local pdk
-/external/rust/crates/tinytemplate pdk
-/external/rust/crates/tinyvec pdk
-/external/rust/crates/tinyvec_macros pdk
-/external/rust/crates/tokio pdk
-/external/rust/crates/tokio-macros pdk
-/external/rust/crates/tokio-stream pdk
-/external/rust/crates/tokio-test pdk
-/external/rust/crates/unicode-bidi pdk
-/external/rust/crates/unicode-normalization pdk
-/external/rust/crates/unicode-segmentation pdk
-/external/rust/crates/unicode-width pdk
-/external/rust/crates/unicode-xid pdk
-/external/rust/crates/untrusted pdk
-/external/rust/crates/url pdk
-/external/rust/crates/uuid pdk
-/external/rust/crates/vmm_vhost pdk
-/external/rust/crates/vsock pdk
-/external/rust/crates/walkdir pdk
-/external/rust/crates/weak-table pdk
-/external/rust/crates/which pdk
-/external/rust/crates/zip pdk
-/external/rust/cxx pdk
-/external/ruy pdk
-/external/s2-geometry-library-java pdk
-/external/scapy pdk-fs
-/external/scrypt pdk
-/external/scudo pdk
-/external/seccomp-tests pdk
-/external/selinux pdk
-/external/setupcompat pdk
-/external/setupdesign pdk
-/external/sfntly pdk qcom_msm8x26
-/external/shaderc/spirv-headers pdk
-/external/shflags pdk
-/external/skia pdk qcom_msm8x26
-/external/skqp cts pdk
-/external/sl4a pdk
-/external/slf4j pdk
-/external/smali pdk
-/external/snakeyaml pdk
-/external/sonic pdk
-/external/sonivox pdk
-/external/speex pdk
-/external/sqlite pdk
-/external/squashfs-tools pdk
-/external/starlark-go pdk
-/external/strace pdk
-/external/stressapptest pdk
-/external/subsampling-scale-image-view pdk
-/external/swiftshader pdk
-/external/tagsoup pdk
-/external/tcpdump pdk
-/external/tensorflow pdk
-/external/testng pdk
-/external/tflite-support pdk
-/external/timezone-boundary-builder pdk
-/external/tinyalsa pdk
-/external/tinyalsa_new pdk
-/external/tinycompress pdk
-/external/tinyxml2 pdk
-/external/toolchain-utils
-/external/toybox pdk
-/external/tpm2-tss pdk
-/external/tremolo pdk
-/external/turbine pdk
-/external/ukey2 pdk
-/external/unicode pdk
-/external/universal-tween-engine
-/external/usrsctp pdk
-/external/v4l2_codec2 pdk
-/external/vboot_reference pdk-fs vboot
-/external/virglrenderer pdk
-/external/vixl pdk
-/external/vm_tools/p9 pdk
-/external/vogar pdk
-/external/volley pdk
-/external/vulkan-headers pdk
-/external/vulkan-validation-layers pdk
-/external/walt pdk
-/external/wayland pdk
-/external/wayland-protocols pdk
-/external/webp pdk qcom_msm8x26
-/external/webrtc pdk
-/external/wpa_supplicant_8 pdk
-/external/wycheproof pdk
-/external/xmp_toolkit pdk
-/external/xz-embedded pdk
-/external/xz-java pdk
-/external/yapf vts pdk projectarch
-/external/zlib pdk
-/external/zopfli pdk
-/external/zstd pdk
-/external/zxing pdk
-/frameworks/av pdk
-/frameworks/base pdk-fs pdk-cw-fs
-/frameworks/compile/libbcc pdk
-/frameworks/compile/mclinker pdk
-/frameworks/compile/slang pdk
-/frameworks/ex pdk-fs pdk-cw-fs
-/frameworks/hardware/interfaces pdk
-/frameworks/layoutlib pdk-fs pdk-cw-fs
-/frameworks/libs/modules-utils pdk-fs pdk-cw-fs
-/frameworks/libs/native_bridge_support pdk
-/frameworks/libs/net pdk-fs pdk-cw-fs
-/frameworks/libs/service_entitlement pdk
-/frameworks/libs/systemui pdk-fs pdk-cw-fs
-/frameworks/minikin pdk-fs pdk-cw-fs
-/frameworks/multidex pdk-fs pdk-cw-fs
-/frameworks/native pdk
-/frameworks/opt/bitmap pdk-fs
-/frameworks/opt/calendar pdk-fs pdk-cw-fs
-/frameworks/opt/car/services pdk-fs
-/frameworks/opt/car/setupwizard pdk
-/frameworks/opt/chips pdk-fs pdk-cw-fs
-/frameworks/opt/colorpicker pdk-fs pdk-cw-fs
-/frameworks/opt/localepicker
-/frameworks/opt/net/ethernet pdk-fs
-/frameworks/opt/net/ims pdk-fs pdk-cw-fs frameworks_ims
-/frameworks/opt/net/voip pdk-fs pdk-cw-fs
-/frameworks/opt/net/wifi pdk
-/frameworks/opt/photoviewer pdk-fs pdk-cw-fs
-/frameworks/opt/setupwizard pdk-fs pdk-cw-fs
-/frameworks/opt/telephony pdk
-/frameworks/opt/timezonepicker pdk-fs pdk-cw-fs
-/frameworks/opt/tv/tvsystem pdk-fs pdk-cw-fs
-/frameworks/opt/vcard pdk-fs pdk-cw-fs
-/frameworks/proto_logging pdk-fs pdk-cw-fs
-/frameworks/rs pdk
-/frameworks/wilhelm pdk-fs pdk-cw-fs
-/hardware/broadcom/libbt pdk
-/hardware/broadcom/wlan broadcom_wlan pdk
-/hardware/google/apf pdk
-/hardware/google/av pdk
-/hardware/google/camera pdk
-/hardware/google/easel easel pdk
-/hardware/google/interfaces pdk
-/hardware/google/pixel generic_fs pixel
-/hardware/google/pixel-sepolicy generic_fs pixel
-/hardware/interfaces pdk
-/hardware/invensense invensense pdk
-/hardware/knowles/athletico/sound_trigger_hal generic_fs coral
-/hardware/libhardware pdk
-/hardware/libhardware_legacy pdk
-/hardware/nxp/nfc pdk
-/hardware/nxp/secure_element pdk
-/hardware/qcom/audio qcom_audio qcom pdk-qcom
-/hardware/qcom/bootctrl pdk-qcom
-/hardware/qcom/bt qcom pdk-qcom
-/hardware/qcom/camera qcom_camera pdk-qcom
-/hardware/qcom/data/ipacfg-mgr qcom pdk-qcom
-/hardware/qcom/display qcom qcom_display pdk-qcom
-/hardware/qcom/gps qcom pdk-qcom qcom_gps
-/hardware/qcom/keymaster qcom qcom_keymaster pdk-qcom
-/hardware/qcom/media qcom pdk-qcom
-/hardware/qcom/msm8960 qcom_msm8960 pdk-qcom
-/hardware/qcom/msm8994 qcom_msm8994 pdk-qcom
-/hardware/qcom/msm8996 qcom_msm8996 pdk-qcom
-/hardware/qcom/msm8x09 qcom_msm8x09
-/hardware/qcom/msm8x26 qcom_msm8x26 pdk-qcom
-/hardware/qcom/msm8x27 qcom_msm8x27 pdk-qcom
-/hardware/qcom/msm8x84 qcom_msm8x84 pdk-qcom
-/hardware/qcom/power qcom pdk-qcom
-/hardware/qcom/sdm845/bt generic_fs qcom_sdm845
-/hardware/qcom/sdm845/data/ipacfg-mgr generic_fs vendor qcom_sdm845
-/hardware/qcom/sdm845/display generic_fs qcom_sdm845
-/hardware/qcom/sdm845/gps generic_fs qcom_sdm845
-/hardware/qcom/sdm845/media generic_fs qcom_sdm845
-/hardware/qcom/sdm845/thermal generic_fs qcom_sdm845
-/hardware/qcom/sdm845/vr generic_fs qcom_sdm845
-/hardware/qcom/sm7150/gps qcom_sm7150
-/hardware/qcom/sm7250/display qcom_sm7250
-/hardware/qcom/sm7250/gps qcom_sm7250
-/hardware/qcom/sm7250/media qcom_sm7250
-/hardware/qcom/sm8150/data/ipacfg-mgr qcom_sm8150
-/hardware/qcom/sm8150/display qcom_sm8150
-/hardware/qcom/sm8150/gps qcom_sm8150
-/hardware/qcom/sm8150/media qcom_sm8150
-/hardware/qcom/sm8150/thermal qcom_sm8150
-/hardware/qcom/sm8150/vr qcom_sm8150
-/hardware/qcom/sm8150p/gps qcom_sm8150p
-/hardware/qcom/wlan qcom_wlan pdk-qcom
-/hardware/ril pdk
-/hardware/samsung/nfc pdk
-/hardware/st/nfc pdk
-/hardware/st/secure_element pdk
-/hardware/st/secure_element2 pdk
-/hardware/ti/am57x pdk
-/libcore pdk
-/libnativehelper pdk
-/packages/apps/BasicSmsReceiver pdk-fs pdk-cw-fs
-/packages/apps/Bluetooth pdk-fs pdk-cw-fs
-/packages/apps/Browser2 pdk-fs
-/packages/apps/Calendar pdk-fs
-/packages/apps/Camera2 pdk-fs
-/packages/apps/Car/Calendar pdk-fs
-/packages/apps/Car/Cluster pdk-fs
-/packages/apps/Car/DebuggingRestrictionController pdk-fs
-/packages/apps/Car/Dialer pdk-fs
-/packages/apps/Car/Hvac pdk-fs
-/packages/apps/Car/LatinIME pdk-fs
-/packages/apps/Car/Launcher pdk-fs
-/packages/apps/Car/LinkViewer pdk-fs
-/packages/apps/Car/LocalMediaPlayer pdk-fs
-/packages/apps/Car/Media pdk-fs
-/packages/apps/Car/Messenger pdk-fs
-/packages/apps/Car/Notification pdk-fs
-/packages/apps/Car/Provision pdk-fs
-/packages/apps/Car/Radio pdk-fs
-/packages/apps/Car/RotaryController pdk-fs
-/packages/apps/Car/Settings pdk-fs
-/packages/apps/Car/SettingsIntelligence pdk-fs
-/packages/apps/Car/SystemUI pdk-fs
-/packages/apps/Car/SystemUpdater pdk-fs
-/packages/apps/Car/libs pdk-fs
-/packages/apps/Car/tests pdk-fs
-/packages/apps/CarrierConfig pdk-fs pdk-cw-fs
-/packages/apps/CellBroadcastReceiver pdk-fs pdk-cw-fs
-/packages/apps/CertInstaller pdk-fs pdk-cw-fs
-/packages/apps/Contacts pdk-fs
-/packages/apps/DeskClock pdk-fs
-/packages/apps/DevCamera pdk
-/packages/apps/Dialer pdk-fs
-/packages/apps/DocumentsUI pdk-fs pdk-cw-fs
-/packages/apps/EmergencyInfo pdk-fs
-/packages/apps/Gallery pdk-fs
-/packages/apps/Gallery2 pdk-fs
-/packages/apps/HTMLViewer pdk-fs
-/packages/apps/ImsServiceEntitlement pdk-fs
-/packages/apps/KeyChain pdk-fs
-/packages/apps/Launcher3 pdk-fs
-/packages/apps/LegacyCamera pdk-fs
-/packages/apps/ManagedProvisioning pdk-fs
-/packages/apps/Messaging pdk-fs
-/packages/apps/Music pdk-fs
-/packages/apps/MusicFX pdk-fs
-/packages/apps/Nfc apps_nfc pdk-fs
-/packages/apps/OnDeviceAppPrediction pdk-fs
-/packages/apps/OneTimeInitializer pdk-fs
-/packages/apps/PhoneCommon pdk-fs pdk-cw-fs
-/packages/apps/Protips pdk-fs
-/packages/apps/Provision pdk-fs
-/packages/apps/QuickAccessWallet pdk-fs
-/packages/apps/QuickSearchBox pdk-fs
-/packages/apps/RemoteProvisioner pdk-fs
-/packages/apps/SafetyRegulatoryInfo pdk-fs
-/packages/apps/SampleLocationAttribution pdk-fs
-/packages/apps/SecureElement pdk-fs apps_se
-/packages/apps/Settings pdk-fs
-/packages/apps/SettingsIntelligence pdk-fs
-/packages/apps/SpareParts pdk-fs
-/packages/apps/Stk apps_stk pdk-fs
-/packages/apps/StorageManager pdk-fs
-/packages/apps/TV pdk
-/packages/apps/Tag pdk-fs
-/packages/apps/Test/connectivity pdk
-/packages/apps/ThemePicker pdk-fs
-/packages/apps/TimeZoneData pdk
-/packages/apps/TimeZoneUpdater pdk
-/packages/apps/Traceur pdk-fs
-/packages/apps/TvSettings pdk-fs
-/packages/apps/UniversalMediaPlayer
-/packages/apps/WallpaperPicker pdk-fs
-/packages/apps/WallpaperPicker2 pdk-fs
-/packages/inputmethods/LatinIME pdk-fs
-/packages/inputmethods/LeanbackIME pdk-fs
-/packages/modules/ArtPrebuilt pdk
-/packages/modules/BootPrebuilt/5.10/arm64 pdk
-/packages/modules/BootPrebuilt/5.4/arm64 pdk
-/packages/modules/CaptivePortalLogin pdk-fs pdk-cw-fs
-/packages/modules/CellBroadcastService pdk
-/packages/modules/Connectivity pdk-fs pdk-cw-fs
-/packages/modules/Cronet pdk-fs pdk-cw-fs
-/packages/modules/DnsResolver pdk-fs pdk-cw-fs
-/packages/modules/ExtServices pdk-fs pdk-cw-fs
-/packages/modules/GeoTZ pdk-fs pdk-cw-fs
-/packages/modules/Gki pdk-fs pdk-cw-fs
-/packages/modules/IPsec pdk
-/packages/modules/ModuleMetadata pdk
-/packages/modules/NetworkPermissionConfig pdk-fs pdk-cw-fs
-/packages/modules/NetworkStack pdk-fs pdk-cw-fs
-/packages/modules/NeuralNetworks pdk-fs pdk-cw-fs
-/packages/modules/Permission pdk-fs pdk-cw-fs
-/packages/modules/RuntimeI18n pdk-fs pdk-cw-fs
-/packages/modules/Scheduling pdk-fs pdk-cw-fs
-/packages/modules/SdkExtensions pdk-fs pdk-cw-fs
-/packages/modules/StatsD pdk-fs pdk-cw-fs
-/packages/modules/TestModule
-/packages/modules/Virtualization pdk
-/packages/modules/Wifi pdk-fs pdk-cw-fs
-/packages/modules/adb pdk
-/packages/modules/common pdk-fs pdk-cw-fs
-/packages/modules/vndk pdk-fs pdk-cw-fs
-/packages/providers/BlockedNumberProvider pdk-fs
-/packages/providers/BookmarkProvider pdk-fs
-/packages/providers/CalendarProvider pdk-fs pdk-cw-fs
-/packages/providers/CallLogProvider pdk-fs
-/packages/providers/ContactsProvider pdk-fs pdk-cw-fs
-/packages/providers/DownloadProvider pdk-fs pdk-cw-fs
-/packages/providers/MediaProvider pdk-fs pdk-cw-fs
-/packages/providers/PartnerBookmarksProvider pdk-fs
-/packages/providers/TelephonyProvider pdk-fs pdk-cw-fs
-/packages/providers/TvProvider pdk-fs
-/packages/providers/UserDictionaryProvider pdk-fs pdk-cw-fs
-/packages/screensavers/Basic pdk-fs
-/packages/screensavers/PhotoTable pdk-fs
-/packages/services/AlternativeNetworkAccess pdk-fs pdk-cw-fs
-/packages/services/BuiltInPrintService pdk-fs pdk-cw-fs
-/packages/services/Car pdk-fs pdk-cw-fs
-/packages/services/Iwlan pdk-fs pdk-cw-fs
-/packages/services/Mms pdk-fs pdk-cw-fs
-/packages/services/Mtp pdk-fs pdk-cw-fs
-/packages/services/Telecomm pdk-fs pdk-cw-fs
-/packages/services/Telephony pdk-fs pdk-cw-fs
-/packages/wallpapers/ImageWallpaper pdk-fs
-/packages/wallpapers/LivePicker pdk-fs
-/pdk pdk
-/platform_testing pdk-fs cts pdk-cw-fs
-/prebuilts/abi-dumps/ndk pdk-fs
-/prebuilts/abi-dumps/platform pdk-fs
-/prebuilts/abi-dumps/vndk pdk-fs
-/prebuilts/android-emulator pdk-fs
-/prebuilts/asuite pdk
-/prebuilts/bazel/darwin-x86_64 darwin pdk
-/prebuilts/bazel/linux-x86_64 pdk linux
-/prebuilts/build-tools pdk
-/prebuilts/bundletool pdk
-/prebuilts/checkcolor pdk
-/prebuilts/checkstyle pdk
-/prebuilts/clang-tools pdk
-/prebuilts/clang/host/darwin-x86 pdk darwin
-/prebuilts/clang/host/linux-x86 pdk
-/prebuilts/cmdline-tools pdk-fs
-/prebuilts/devtools pdk-fs
-/prebuilts/fuchsia_sdk pdk-fs
-/prebuilts/gcc/darwin-x86/aarch64/aarch64-linux-android-4.9 pdk darwin arm
-/prebuilts/gcc/darwin-x86/arm/arm-linux-androideabi-4.9 pdk darwin arm
-/prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1 pdk darwin
-/prebuilts/gcc/darwin-x86/x86/x86_64-linux-android-4.9 pdk darwin x86
-/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 pdk linux arm
-/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9 pdk linux arm
-/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8 pdk linux
-/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8 pdk-fs
-/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9 pdk linux x86
-/prebuilts/gdb/darwin-x86 darwin pdk
-/prebuilts/gdb/linux-x86 pdk linux
-/prebuilts/go/darwin-x86 tradefed darwin pdk
-/prebuilts/go/linux-x86 tradefed pdk linux
-/prebuilts/gradle-plugin pdk-fs pdk-cw-fs pdk
-/prebuilts/jdk/jdk11 pdk
-/prebuilts/jdk/jdk8 pdk
-/prebuilts/jdk/jdk9 pdk
-/prebuilts/ktlint pdk
-/prebuilts/manifest-merger pdk
-/prebuilts/maven_repo/android pdk-fs pdk-cw-fs
-/prebuilts/maven_repo/bumptech pdk-fs pdk-cw-fs
-/prebuilts/misc pdk
-/prebuilts/module_sdk/Connectivity pdk
-/prebuilts/module_sdk/IPsec pdk
-/prebuilts/module_sdk/Media pdk
-/prebuilts/module_sdk/MediaProvider pdk
-/prebuilts/module_sdk/Permission pdk
-/prebuilts/module_sdk/Scheduling pdk
-/prebuilts/module_sdk/SdkExtensions pdk
-/prebuilts/module_sdk/StatsD pdk
-/prebuilts/module_sdk/Wifi pdk
-/prebuilts/module_sdk/art pdk
-/prebuilts/module_sdk/conscrypt pdk
-/prebuilts/ndk pdk
-/prebuilts/python/darwin-x86/2.7.5 pdk-fs pdk-cw-fs darwin pdk
-/prebuilts/python/linux-x86/2.7.5 pdk-fs pdk-cw-fs pdk linux
-/prebuilts/qemu-kernel pdk
-/prebuilts/r8 pdk
-/prebuilts/remoteexecution-client pdk
-/prebuilts/runtime pdk
-/prebuilts/rust pdk
-/prebuilts/sdk pdk
-/prebuilts/tools pdk tools
-/prebuilts/vndk/v28 pdk
-/prebuilts/vndk/v29 pdk
-/prebuilts/vndk/v30 pdk
-/sdk pdk-fs pdk-cw-fs
-/system/apex pdk
-/system/bpf pdk
-/system/bpfprogs pdk
-/system/bt pdk
-/system/ca-certificates pdk
-/system/chre pdk
-/system/connectivity/wificond pdk
-/system/core pdk
-/system/extras pdk
-/system/gatekeeper pdk
-/system/gsid pdk
-/system/hardware/interfaces pdk
-/system/hwservicemanager pdk
-/system/incremental_delivery pdk
-/system/iorap pdk
-/system/keymaster pdk
-/system/libartpalette pdk
-/system/libbase pdk
-/system/libfmq pdk
-/system/libhidl pdk
-/system/libhwbinder pdk
-/system/libprocinfo pdk
-/system/libsysprop pdk
-/system/libufdt pdk
-/system/libvintf pdk
-/system/libziparchive pdk
-/system/linkerconfig pdk
-/system/logging pdk
-/system/media pdk
-/system/memory/libdmabufheap pdk
-/system/memory/libion pdk
-/system/memory/libmeminfo pdk
-/system/memory/libmemtrack pdk
-/system/memory/libmemunreachable pdk
-/system/memory/lmkd pdk
-/system/netd pdk
-/system/nfc pdk
-/system/nvram pdk
-/system/security pdk
-/system/sepolicy pdk
-/system/server_configurable_flags pdk
-/system/teeui pdk
-/system/testing/gtest_extras pdk
-/system/timezone pdk
-/system/tools/aidl pdk
-/system/tools/hidl pdk
-/system/tools/mkbootimg pdk
-/system/tools/sysprop pdk
-/system/tools/xsdc pdk
-/system/unwinding pdk
-/system/update_engine pdk
-/system/vold pdk
-/test/app_compat/csuite
-/test/catbox
-/test/cts-root
-/test/framework vts pdk projectarch
-/test/mlts/benchmark pdk
-/test/mlts/models pdk
-/test/mts
-/test/vti/dashboard vts pdk projectarch
-/test/vti/fuzz_test_serving vts pdk projectarch
-/test/vti/test_serving vts pdk projectarch
-/test/vts vts pdk
-/test/vts-testcase/fuzz vts pdk projectarch
-/test/vts-testcase/hal vts pdk
-/test/vts-testcase/hal-trace vts pdk
-/test/vts-testcase/kernel vts pdk
-/test/vts-testcase/nbu vts pdk projectarch
-/test/vts-testcase/performance vts pdk projectarch
-/test/vts-testcase/security vts pdk projectarch
-/test/vts-testcase/vndk vts pdk
-/tools/aadevtools pdk
-/tools/acloud vts tradefed pdk tools projectarch
-/tools/adt/idea notdefault tools
-/tools/apifinder pdk tools
-/tools/apksig tradefed pdk
-/tools/apkzlib tradefed pdk
-/tools/asuite pdk
-/tools/base notdefault tools
-/tools/build notdefault tools
-/tools/carrier_settings tools
-/tools/currysrc pdk
-/tools/dexter pdk-fs tools
-/tools/doc_generation pdk tools
-/tools/external/fat32lib tools
-/tools/external_updater tools
-/tools/idea notdefault tools
-/tools/metalava pdk tools
-/tools/motodev notdefault motodev
-/tools/ndkports pdk
-/tools/repohooks cts tradefed developers pdk tools adt-infra motodev
-/tools/security pdk tools
-/tools/studio/cloud notdefault tools
-/tools/swt notdefault tools
-/tools/test/connectivity pdk
-/tools/test/graphicsbenchmark pdk
-/tools/test/openhst tools
-/tools/tradefederation/prebuilts tradefed pdk
-/tools/treble pdk tools
-/tools/trebuchet pdk-fs cts pdk-cw-fs pdk tools
-/toolchain/benchmark
-/external/llvm-project pdk
-/toolchain/pgo-profiles pdk
-/tools/platform-compat pdk-fs pdk-cw-fs pdk
+/device/amlogic/yukawa yukawa pdk device remote-review=android
+/device/amlogic/yukawa-kernel yukawa pdk device remote-review=android
+/device/common pdk-cw-fs pdk remote-review=android
+/device/generic/arm64 pdk remote-review=android
+/device/generic/armv7-a-neon pdk remote-review=android
+/device/generic/art pdk remote-review=android
+/device/generic/car pdk remote-review=android
+/device/generic/common pdk remote-review=android
+/device/generic/goldfish pdk remote-review=android
+/device/generic/goldfish-opengl pdk remote-review=android
+/device/generic/mini-emulator-arm64 pdk remote-review=android
+/device/generic/mini-emulator-armv7-a-neon pdk remote-review=android
+/device/generic/mini-emulator-x86 pdk remote-review=android
+/device/generic/mini-emulator-x86_64 pdk remote-review=android
+/device/generic/opengl-transport pdk remote-review=android
+/device/generic/qemu pdk remote-review=android
+/device/generic/trusty pdk remote-review=android
+/device/generic/uml pdk device remote-review=android
+/device/generic/vulkan-cereal pdk remote-review=android
+/device/generic/x86 pdk remote-review=android
+/device/generic/x86_64 pdk remote-review=android
+/device/google/atv broadcom_pdk generic_fs pdk device remote-review=android
+/device/google/barbet barbet device remote-review=android
+/device/google/barbet-kernel barbet device remote-review=android
+/device/google/barbet-sepolicy barbet device remote-review=android
+/device/google/bonito bonito device remote-review=android
+/device/google/bonito-kernel bonito device remote-review=android
+/device/google/bonito-sepolicy bonito device remote-review=android
+/device/google/bramble bramble device remote-review=android
+/device/google/bramble-sepolicy bramble device remote-review=android
+/device/google/contexthub pdk device remote-review=android
+/device/google/coral generic_fs coral device remote-review=android
+/device/google/coral-kernel generic_fs coral device remote-review=android
+/device/google/coral-sepolicy generic_fs coral device remote-review=android
+/device/google/crosshatch crosshatch generic_fs device remote-review=android
+/device/google/crosshatch-kernel crosshatch generic_fs device remote-review=android
+/device/google/crosshatch-sepolicy crosshatch generic_fs device remote-review=android
+/device/google/cuttlefish pdk device remote-review=android
+/device/google/cuttlefish_prebuilts pdk device remote-review=android
+/device/google/fuchsia device remote-review=android
+/device/google/redbull redbull device remote-review=android
+/device/google/redbull-kernel bramble redfin device remote-review=android
+/device/google/redbull-sepolicy redbull device remote-review=android
+/device/google/redfin redfin device remote-review=android
+/device/google/redfin-sepolicy redfin device remote-review=android
+/device/google/sunfish sunfish device remote-review=android
+/device/google/sunfish-kernel sunfish device remote-review=android
+/device/google/sunfish-sepolicy sunfish device remote-review=android
+/device/google/trout pdk trout device gull remote-review=android
+/device/google/vrservices pdk remote-review=android
+/device/google_car pdk remote-review=android
+/device/linaro/dragonboard dragonboard pdk device remote-review=android
+/device/linaro/dragonboard-kernel dragonboard pdk device remote-review=android
+/device/linaro/hikey hikey pdk device remote-review=android
+/device/linaro/hikey-kernel hikey pdk device remote-review=android
+/device/linaro/poplar poplar pdk device remote-review=android
+/device/linaro/poplar-kernel poplar pdk device remote-review=android
+/device/mediatek/wembley-sepolicy device remote-review=android
+/device/sample pdk remote-review=android
+/device/ti/beagle_x15 pdk beagle_x15 device remote-review=android
+/device/ti/beagle_x15-kernel pdk beagle_x15 device remote-review=android
+/kernel/configs vts pdk remote-review=android
+/kernel/prebuilts/4.19/arm64 pdk remote-review=android
+/kernel/prebuilts/5.10/arm64 pdk remote-review=android
+/kernel/prebuilts/5.10/x86_64 pdk remote-review=android
+/kernel/prebuilts/5.4/arm64 pdk remote-review=android
+/kernel/prebuilts/5.4/x86_64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/4.19/arm64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/4.19/x86-64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/5.10/arm64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/5.10/x86-64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/5.4/arm64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/5.4/x86-64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/mainline/arm64 pdk remote-review=android
+/kernel/prebuilts/common-modules/virtual-device/mainline/x86-64 pdk remote-review=android
+/kernel/prebuilts/mainline/arm64 pdk remote-review=android
+/kernel/tests vts pdk remote-review=android
+/art pdk remote-review=android
+/bionic pdk remote-review=android
+/bootable/libbootloader vts pdk remote-review=android
+/bootable/recovery pdk remote-review=android
+/build/make pdk remote-review=android
+/build/bazel pdk remote-review=android
+/build/blueprint tradefed pdk remote-review=android
+/build/pesto pdk remote-review=android
+/build/soong tradefed pdk remote-review=android
+/cts pdk-fs cts pdk-cw-fs remote-review=android
+/dalvik pdk-fs pdk-cw-fs remote-review=android
+/developers/build developers pdk remote-review=android
+/developers/demos developers remote-review=android
+/developers/samples/android developers remote-review=android
+/development pdk-fs pdk-cw-fs developers remote-review=android
+/external/FP16 pdk remote-review=android
+/external/FXdiv pdk remote-review=android
+/external/ImageMagick pdk remote-review=android
+/external/OpenCL-CTS remote-review=android
+/external/OpenCSD pdk remote-review=android
+/external/Reactive-Extensions/RxCpp pdk remote-review=android
+/external/XNNPACK pdk remote-review=android
+/external/aac pdk remote-review=android
+/external/abseil-cpp pdk remote-review=android
+/external/adhd pdk remote-review=android
+/external/adt-infra pdk-fs notdefault adt-infra remote-review=android
+/external/android-clat pdk remote-review=android
+/external/androidplot pdk remote-review=android
+/external/angle pdk remote-review=android
+/external/ant-glob pdk remote-review=android
+/external/antlr pdk remote-review=android
+/external/apache-commons-bcel pdk remote-review=android
+/external/apache-commons-compress pdk remote-review=android
+/external/apache-commons-math pdk remote-review=android
+/external/apache-harmony pdk remote-review=android
+/external/apache-http pdk remote-review=android
+/external/apache-xml pdk remote-review=android
+/external/arm-neon-tests vendor remote-review=android
+/external/arm-optimized-routines pdk remote-review=android
+/external/arm-trusted-firmware pdk remote-review=android
+/external/auto pdk remote-review=android
+/external/autotest pdk-fs remote-review=android
+/external/avb pdk remote-review=android
+/external/bazelbuild-rules_android pdk remote-review=android
+/external/bc pdk remote-review=android
+/external/bcc pdk remote-review=android
+/external/blktrace pdk remote-review=android
+/external/boringssl pdk remote-review=android
+/external/bouncycastle pdk remote-review=android
+/external/brotli pdk remote-review=android
+/external/bsdiff pdk remote-review=android
+/external/bzip2 pdk remote-review=android
+/external/caliper pdk remote-review=android
+/external/capstone pdk remote-review=android
+/external/catch2 pdk remote-review=android
+/external/cblas pdk remote-review=android
+/external/cbor-java pdk remote-review=android
+/external/chromium-trace pdk remote-review=android
+/external/chromium-webview pdk remote-review=android
+/external/clang pdk remote-review=android
+/external/cldr pdk remote-review=android
+/external/cn-cbor pdk remote-review=android
+/external/compiler-rt pdk remote-review=android
+/external/connectedappssdk pdk remote-review=android
+/external/conscrypt pdk remote-review=android
+/external/cpu_features pdk remote-review=android
+/external/cpuinfo pdk remote-review=android
+/external/crcalc pdk remote-review=android
+/external/cros/system_api pdk remote-review=android
+/external/crosvm pdk remote-review=android
+/external/curl pdk remote-review=android
+/external/dagger2 pdk remote-review=android
+/external/deqp pdk-fs remote-review=android
+/external/deqp-deps/SPIRV-Headers pdk-fs remote-review=android
+/external/deqp-deps/SPIRV-Tools pdk-fs remote-review=android
+/external/deqp-deps/amber pdk-fs remote-review=android
+/external/deqp-deps/glslang pdk-fs remote-review=android
+/external/desugar pdk remote-review=android
+/external/dexmaker pdk remote-review=android
+/external/dlmalloc pdk remote-review=android
+/external/dng_sdk pdk remote-review=android
+/external/dnsmasq pdk remote-review=android
+/external/doclava pdk remote-review=android
+/external/dokka pdk remote-review=android
+/external/downloader pdk remote-review=android
+/external/drm_hwcomposer pdk-fs drm_hwcomposer remote-review=android
+/external/drrickorang pdk remote-review=android
+/external/dtc pdk remote-review=android
+/external/dynamic_depth pdk remote-review=android
+/external/e2fsprogs pdk remote-review=android
+/external/easymock pdk remote-review=android
+/external/eigen pdk remote-review=android
+/external/elfutils pdk remote-review=android
+/external/emma pdk remote-review=android
+/external/erofs-utils pdk remote-review=android
+/external/error_prone pdk remote-review=android
+/external/escapevelocity pdk remote-review=android
+/external/ethtool pdk remote-review=android
+/external/exoplayer pdk remote-review=android
+/external/expat pdk remote-review=android
+/external/f2fs-tools pdk remote-review=android
+/external/fastrpc pdk remote-review=android
+/external/fdlibm pdk remote-review=android
+/external/fec pdk remote-review=android
+/external/fft2d pdk remote-review=android
+/external/firebase-messaging pdk remote-review=android
+/external/flac pdk remote-review=android
+/external/flatbuffers pdk remote-review=android
+/external/fmtlib pdk remote-review=android
+/external/fonttools pdk remote-review=android
+/external/freetype pdk remote-review=android
+/external/fsck_msdos pdk remote-review=android
+/external/fsverity-utils pdk remote-review=android
+/external/gemmlowp pdk remote-review=android
+/external/geojson-jackson pdk remote-review=android
+/external/geonames pdk remote-review=android
+/external/gflags pdk remote-review=android
+/external/giflib pdk qcom_msm8x26 remote-review=android
+/external/glide pdk remote-review=android
+/external/golang-protobuf pdk remote-review=android
+/external/google-benchmark pdk remote-review=android
+/external/google-breakpad pdk-fs remote-review=android
+/external/google-fonts/arbutus-slab pdk remote-review=android
+/external/google-fonts/arvo pdk remote-review=android
+/external/google-fonts/barlow pdk remote-review=android
+/external/google-fonts/big-shoulders-text pdk remote-review=android
+/external/google-fonts/carrois-gothic-sc pdk remote-review=android
+/external/google-fonts/coming-soon pdk remote-review=android
+/external/google-fonts/cutive-mono pdk remote-review=android
+/external/google-fonts/dancing-script pdk remote-review=android
+/external/google-fonts/fraunces pdk remote-review=android
+/external/google-fonts/karla pdk remote-review=android
+/external/google-fonts/lato pdk remote-review=android
+/external/google-fonts/lustria pdk remote-review=android
+/external/google-fonts/rubik pdk remote-review=android
+/external/google-fonts/source-sans-pro pdk remote-review=android
+/external/google-fonts/zilla-slab pdk remote-review=android
+/external/google-fruit pdk remote-review=android
+/external/google-java-format pdk remote-review=android
+/external/google-styleguide pdk remote-review=android
+/external/googletest pdk remote-review=android
+/external/gptfdisk pdk remote-review=android
+/external/grpc-grpc tradefed pdk remote-review=android
+/external/grpc-grpc-java tradefed pdk remote-review=android
+/external/guava pdk remote-review=android
+/external/guice pdk remote-review=android
+/external/gwp_asan pdk remote-review=android
+/external/hamcrest pdk remote-review=android
+/external/harfbuzz_ng pdk qcom_msm8x26 remote-review=android
+/external/hyphenation-patterns pdk remote-review=android
+/external/icing pdk remote-review=android
+/external/icu pdk remote-review=android
+/external/igt-gpu-tools pdk remote-review=android
+/external/image_io pdk remote-review=android
+/external/ims pdk remote-review=android
+/external/iperf3 pdk remote-review=android
+/external/iproute2 pdk remote-review=android
+/external/ipsec-tools pdk remote-review=android
+/external/iptables pdk remote-review=android
+/external/iputils pdk remote-review=android
+/external/iw pdk remote-review=android
+/external/jackson-annotations pdk remote-review=android
+/external/jackson-core pdk remote-review=android
+/external/jackson-databind pdk remote-review=android
+/external/jacoco pdk remote-review=android
+/external/jarjar pdk remote-review=android
+/external/javaparser pdk remote-review=android
+/external/javapoet pdk remote-review=android
+/external/javasqlite pdk remote-review=android
+/external/javassist pdk remote-review=android
+/external/jcommander pdk remote-review=android
+/external/jdiff pdk remote-review=android
+/external/jemalloc_new pdk remote-review=android
+/external/jimfs pdk remote-review=android
+/external/jline pdk-fs tradefed pdk remote-review=android
+/external/jsilver pdk remote-review=android
+/external/jsmn pdk remote-review=android
+/external/jsoncpp pdk remote-review=android
+/external/jsr305 pdk remote-review=android
+/external/jsr330 pdk remote-review=android
+/external/junit pdk remote-review=android
+/external/junit-params pdk remote-review=android
+/external/kernel-headers pdk remote-review=android
+/external/kmod pdk remote-review=android
+/external/kotlinc pdk remote-review=android
+/external/kotlinx.atomicfu pdk remote-review=android
+/external/kotlinx.coroutines pdk remote-review=android
+/external/kotlinx.metadata pdk remote-review=android
+/external/ksoap2 pdk remote-review=android
+/external/libabigail pdk remote-review=android
+/external/libaom pdk remote-review=android
+/external/libavc pdk remote-review=android
+/external/libbackup pdk remote-review=android
+/external/libbrillo pdk remote-review=android
+/external/libcap pdk remote-review=android
+/external/libcap-ng pdk remote-review=android
+/external/libchrome pdk remote-review=android
+/external/libchromeos-rs pdk remote-review=android
+/external/libcppbor pdk remote-review=android
+/external/libcups pdk-fs pdk-cw-fs remote-review=android
+/external/libcxx pdk remote-review=android
+/external/libcxxabi pdk remote-review=android
+/external/libdivsufsort pdk remote-review=android
+/external/libdrm pdk remote-review=android
+/external/libepoxy pdk remote-review=android
+/external/libese pdk remote-review=android
+/external/libevent pdk remote-review=android
+/external/libexif pdk remote-review=android
+/external/libffi pdk remote-review=android
+/external/libfuse pdk remote-review=android
+/external/libgav1 pdk remote-review=android
+/external/libgsm pdk remote-review=android
+/external/libhevc pdk remote-review=android
+/external/libiio pdk remote-review=android
+/external/libjpeg-turbo pdk remote-review=android
+/external/libkmsxx pdk remote-review=android
+/external/libldac pdk remote-review=android
+/external/libmpeg2 pdk remote-review=android
+/external/libnetfilter_conntrack pdk remote-review=android
+/external/libnfnetlink pdk remote-review=android
+/external/libnl pdk remote-review=android
+/external/libogg pdk remote-review=android
+/external/libopus pdk remote-review=android
+/external/libpcap pdk remote-review=android
+/external/libphonenumber pdk remote-review=android
+/external/libpng pdk remote-review=android
+/external/libprotobuf-mutator pdk remote-review=android
+/external/libsrtp2 pdk remote-review=android
+/external/libtextclassifier pdk remote-review=android
+/external/libusb pdk remote-review=android
+/external/libutf pdk remote-review=android
+/external/libvpx pdk remote-review=android
+/external/libwebm pdk remote-review=android
+/external/libwebsockets pdk remote-review=android
+/external/libxaac pdk remote-review=android
+/external/libxkbcommon pdk remote-review=android
+/external/libxml2 pdk libxml2 remote-review=android
+/external/libyuv libyuv pdk remote-review=android
+/external/linux-kselftest vts pdk remote-review=android
+/external/llvm pdk remote-review=android
+/external/lmfit pdk remote-review=android
+/external/lottie pdk remote-review=android
+/external/ltp vts pdk remote-review=android
+/external/lua pdk remote-review=android
+/external/lz4 pdk remote-review=android
+/external/lzma pdk remote-review=android
+/external/marisa-trie pdk remote-review=android
+/external/markdown pdk remote-review=android
+/external/mdnsresponder pdk remote-review=android
+/external/mesa3d pdk-fs pdk-cw-fs remote-review=android
+/external/mime-support pdk remote-review=android
+/external/minigbm pdk remote-review=android
+/external/minijail pdk remote-review=android
+/external/mksh pdk remote-review=android
+/external/mockftpserver pdk remote-review=android
+/external/mockito pdk remote-review=android
+/external/mockwebserver pdk remote-review=android
+/external/modp_b64 pdk remote-review=android
+/external/mp4parser pdk remote-review=android
+/external/ms-tpm-20-ref pdk remote-review=android
+/external/mtools pdk remote-review=android
+/external/mtpd pdk remote-review=android
+/external/nanohttpd pdk remote-review=android
+/external/nanopb-c pdk remote-review=android
+/external/naver-fonts pdk remote-review=android
+/external/neon_2_sse pdk remote-review=android
+/external/neven pdk remote-review=android
+/external/newfs_msdos pdk remote-review=android
+/external/nist-pkits pdk remote-review=android
+/external/nist-sip pdk remote-review=android
+/external/nos/host/generic pdk remote-review=android
+/external/noto-fonts pdk remote-review=android
+/external/oauth pdk remote-review=android
+/external/objenesis pdk remote-review=android
+/external/oboe pdk remote-review=android
+/external/oj-libjdwp pdk remote-review=android
+/external/okhttp pdk remote-review=android
+/external/okhttp4 pdk remote-review=android
+/external/okio pdk remote-review=android
+/external/one-true-awk pdk remote-review=android
+/external/opencensus-java tradefed pdk remote-review=android
+/external/openscreen pdk remote-review=android
+/external/openssh pdk remote-review=android
+/external/oss-fuzz pdk remote-review=android
+/external/owasp/sanitizer pdk remote-review=android
+/external/parameter-framework pdk remote-review=android
+/external/pcre pdk remote-review=android
+/external/pdfium pdk remote-review=android
+/external/perfetto pdk remote-review=android
+/external/pffft pdk remote-review=android
+/external/piex pdk remote-review=android
+/external/pigweed pdk remote-review=android
+/external/ply pdk remote-review=android
+/external/ppp pdk remote-review=android
+/external/proguard pdk remote-review=android
+/external/protobuf pdk remote-review=android
+/external/psimd pdk remote-review=android
+/external/pthreadpool pdk remote-review=android
+/external/puffin pdk remote-review=android
+/external/python/apitools pdk remote-review=android
+/external/python/asn1crypto pdk remote-review=android
+/external/python/cffi pdk remote-review=android
+/external/python/cpython2 pdk remote-review=android
+/external/python/cpython3 pdk remote-review=android
+/external/python/cryptography pdk remote-review=android
+/external/python/dateutil pdk remote-review=android
+/external/python/enum34 vts pdk remote-review=android
+/external/python/funcsigs pdk remote-review=android
+/external/python/futures vts pdk remote-review=android
+/external/python/google-api-python-client vts pdk remote-review=android
+/external/python/httplib2 vts pdk remote-review=android
+/external/python/ipaddress pdk remote-review=android
+/external/python/jinja pdk remote-review=android
+/external/python/markupsafe pdk remote-review=android
+/external/python/mock pdk remote-review=android
+/external/python/oauth2client vts pdk remote-review=android
+/external/python/parse_type vts pdk remote-review=android
+/external/python/pyasn1 vts pdk remote-review=android
+/external/python/pyasn1-modules vts pdk remote-review=android
+/external/python/pybind11 pdk remote-review=android
+/external/python/pycparser pdk remote-review=android
+/external/python/pyfakefs pdk remote-review=android
+/external/python/pyopenssl pdk remote-review=android
+/external/python/rsa vts pdk remote-review=android
+/external/python/setuptools vts pdk remote-review=android
+/external/python/six vts pdk remote-review=android
+/external/python/uritemplates vts pdk remote-review=android
+/external/rappor pdk remote-review=android
+/external/replicaisland pdk remote-review=android
+/external/rmi4utils pdk remote-review=android
+/external/rnnoise pdk remote-review=android
+/external/robolectric-shadows pdk-fs pdk-cw-fs remote-review=android
+/external/roboto-fonts pdk remote-review=android
+/external/rootdev pdk remote-review=android
+/external/rust/crates/ahash pdk remote-review=android
+/external/rust/crates/aho-corasick pdk remote-review=android
+/external/rust/crates/android_log-sys pdk remote-review=android
+/external/rust/crates/android_logger pdk remote-review=android
+/external/rust/crates/anyhow pdk remote-review=android
+/external/rust/crates/arbitrary pdk remote-review=android
+/external/rust/crates/async-stream pdk remote-review=android
+/external/rust/crates/async-stream-impl pdk remote-review=android
+/external/rust/crates/async-task pdk remote-review=android
+/external/rust/crates/async-trait pdk remote-review=android
+/external/rust/crates/atty pdk remote-review=android
+/external/rust/crates/bencher pdk remote-review=android
+/external/rust/crates/bindgen pdk remote-review=android
+/external/rust/crates/bitflags pdk remote-review=android
+/external/rust/crates/bstr pdk remote-review=android
+/external/rust/crates/byteorder pdk remote-review=android
+/external/rust/crates/bytes pdk remote-review=android
+/external/rust/crates/cast pdk remote-review=android
+/external/rust/crates/cexpr pdk remote-review=android
+/external/rust/crates/cfg-if pdk remote-review=android
+/external/rust/crates/chrono pdk remote-review=android
+/external/rust/crates/clang-sys pdk remote-review=android
+/external/rust/crates/clap pdk remote-review=android
+/external/rust/crates/codespan-reporting pdk remote-review=android
+/external/rust/crates/crc32fast pdk remote-review=android
+/external/rust/crates/criterion pdk remote-review=android
+/external/rust/crates/criterion-plot pdk remote-review=android
+/external/rust/crates/crossbeam-channel pdk remote-review=android
+/external/rust/crates/crossbeam-deque pdk remote-review=android
+/external/rust/crates/crossbeam-epoch pdk remote-review=android
+/external/rust/crates/crossbeam-utils pdk remote-review=android
+/external/rust/crates/csv pdk remote-review=android
+/external/rust/crates/csv-core pdk remote-review=android
+/external/rust/crates/derive_arbitrary pdk remote-review=android
+/external/rust/crates/downcast-rs pdk remote-review=android
+/external/rust/crates/either pdk remote-review=android
+/external/rust/crates/env_logger pdk remote-review=android
+/external/rust/crates/fallible-iterator pdk remote-review=android
+/external/rust/crates/fallible-streaming-iterator pdk remote-review=android
+/external/rust/crates/flate2 pdk remote-review=android
+/external/rust/crates/fnv pdk remote-review=android
+/external/rust/crates/form_urlencoded pdk remote-review=android
+/external/rust/crates/futures pdk remote-review=android
+/external/rust/crates/futures-channel pdk remote-review=android
+/external/rust/crates/futures-core pdk remote-review=android
+/external/rust/crates/futures-executor pdk remote-review=android
+/external/rust/crates/futures-io pdk remote-review=android
+/external/rust/crates/futures-macro pdk remote-review=android
+/external/rust/crates/futures-sink pdk remote-review=android
+/external/rust/crates/futures-task pdk remote-review=android
+/external/rust/crates/futures-util pdk remote-review=android
+/external/rust/crates/gdbstub pdk remote-review=android
+/external/rust/crates/getrandom pdk remote-review=android
+/external/rust/crates/glob pdk remote-review=android
+/external/rust/crates/grpcio pdk remote-review=android
+/external/rust/crates/grpcio-compiler pdk remote-review=android
+/external/rust/crates/grpcio-sys pdk remote-review=android
+/external/rust/crates/half pdk remote-review=android
+/external/rust/crates/hashbrown pdk remote-review=android
+/external/rust/crates/hashlink pdk remote-review=android
+/external/rust/crates/heck pdk remote-review=android
+/external/rust/crates/idna pdk remote-review=android
+/external/rust/crates/instant pdk remote-review=android
+/external/rust/crates/intrusive-collections pdk remote-review=android
+/external/rust/crates/itertools pdk remote-review=android
+/external/rust/crates/itoa pdk remote-review=android
+/external/rust/crates/lazy_static pdk remote-review=android
+/external/rust/crates/lazycell pdk remote-review=android
+/external/rust/crates/libc pdk remote-review=android
+/external/rust/crates/libfuzzer-sys pdk remote-review=android
+/external/rust/crates/libloading pdk remote-review=android
+/external/rust/crates/libm pdk remote-review=android
+/external/rust/crates/libsqlite3-sys pdk remote-review=android
+/external/rust/crates/libz-sys pdk remote-review=android
+/external/rust/crates/linked-hash-map pdk remote-review=android
+/external/rust/crates/lock_api pdk remote-review=android
+/external/rust/crates/log pdk remote-review=android
+/external/rust/crates/lru-cache pdk remote-review=android
+/external/rust/crates/macaddr pdk remote-review=android
+/external/rust/crates/managed pdk remote-review=android
+/external/rust/crates/matches pdk remote-review=android
+/external/rust/crates/memchr pdk remote-review=android
+/external/rust/crates/memoffset pdk remote-review=android
+/external/rust/crates/mio pdk remote-review=android
+/external/rust/crates/nix pdk remote-review=android
+/external/rust/crates/no-panic pdk remote-review=android
+/external/rust/crates/nom pdk remote-review=android
+/external/rust/crates/num-derive pdk remote-review=android
+/external/rust/crates/num-integer pdk remote-review=android
+/external/rust/crates/num-traits pdk remote-review=android
+/external/rust/crates/num_cpus pdk remote-review=android
+/external/rust/crates/once_cell pdk remote-review=android
+/external/rust/crates/oorandom pdk remote-review=android
+/external/rust/crates/parking_lot pdk remote-review=android
+/external/rust/crates/parking_lot_core pdk remote-review=android
+/external/rust/crates/paste pdk remote-review=android
+/external/rust/crates/peeking_take_while pdk remote-review=android
+/external/rust/crates/percent-encoding pdk remote-review=android
+/external/rust/crates/pin-project pdk remote-review=android
+/external/rust/crates/pin-project-internal pdk remote-review=android
+/external/rust/crates/pin-project-lite pdk remote-review=android
+/external/rust/crates/pin-utils pdk remote-review=android
+/external/rust/crates/plotters pdk remote-review=android
+/external/rust/crates/plotters-backend pdk remote-review=android
+/external/rust/crates/plotters-svg pdk remote-review=android
+/external/rust/crates/ppv-lite86 pdk remote-review=android
+/external/rust/crates/proc-macro-error pdk remote-review=android
+/external/rust/crates/proc-macro-error-attr pdk remote-review=android
+/external/rust/crates/proc-macro-hack pdk remote-review=android
+/external/rust/crates/proc-macro-nested pdk remote-review=android
+/external/rust/crates/proc-macro2 pdk remote-review=android
+/external/rust/crates/protobuf pdk remote-review=android
+/external/rust/crates/protobuf-codegen pdk remote-review=android
+/external/rust/crates/quiche pdk remote-review=android
+/external/rust/crates/quote pdk remote-review=android
+/external/rust/crates/rand pdk remote-review=android
+/external/rust/crates/rand_chacha pdk remote-review=android
+/external/rust/crates/rand_core pdk remote-review=android
+/external/rust/crates/rand_xorshift pdk remote-review=android
+/external/rust/crates/rayon pdk remote-review=android
+/external/rust/crates/rayon-core pdk remote-review=android
+/external/rust/crates/regex pdk remote-review=android
+/external/rust/crates/regex-automata pdk remote-review=android
+/external/rust/crates/regex-syntax pdk remote-review=android
+/external/rust/crates/remain pdk remote-review=android
+/external/rust/crates/ring pdk remote-review=android
+/external/rust/crates/rusqlite pdk remote-review=android
+/external/rust/crates/rustc-hash pdk remote-review=android
+/external/rust/crates/rustversion pdk remote-review=android
+/external/rust/crates/ryu pdk remote-review=android
+/external/rust/crates/same-file pdk remote-review=android
+/external/rust/crates/scopeguard pdk remote-review=android
+/external/rust/crates/serde pdk remote-review=android
+/external/rust/crates/serde_cbor pdk remote-review=android
+/external/rust/crates/serde_derive pdk remote-review=android
+/external/rust/crates/serde_json pdk remote-review=android
+/external/rust/crates/serde_test pdk remote-review=android
+/external/rust/crates/shared_child pdk remote-review=android
+/external/rust/crates/shlex pdk remote-review=android
+/external/rust/crates/slab pdk remote-review=android
+/external/rust/crates/smallvec pdk remote-review=android
+/external/rust/crates/spin pdk remote-review=android
+/external/rust/crates/structopt pdk remote-review=android
+/external/rust/crates/structopt-derive pdk remote-review=android
+/external/rust/crates/syn pdk remote-review=android
+/external/rust/crates/syn-mid pdk remote-review=android
+/external/rust/crates/termcolor pdk remote-review=android
+/external/rust/crates/textwrap pdk remote-review=android
+/external/rust/crates/thiserror pdk remote-review=android
+/external/rust/crates/thiserror-impl pdk remote-review=android
+/external/rust/crates/thread_local pdk remote-review=android
+/external/rust/crates/tinytemplate pdk remote-review=android
+/external/rust/crates/tinyvec pdk remote-review=android
+/external/rust/crates/tinyvec_macros pdk remote-review=android
+/external/rust/crates/tokio pdk remote-review=android
+/external/rust/crates/tokio-macros pdk remote-review=android
+/external/rust/crates/tokio-stream pdk remote-review=android
+/external/rust/crates/tokio-test pdk remote-review=android
+/external/rust/crates/unicode-bidi pdk remote-review=android
+/external/rust/crates/unicode-normalization pdk remote-review=android
+/external/rust/crates/unicode-segmentation pdk remote-review=android
+/external/rust/crates/unicode-width pdk remote-review=android
+/external/rust/crates/unicode-xid pdk remote-review=android
+/external/rust/crates/untrusted pdk remote-review=android
+/external/rust/crates/url pdk remote-review=android
+/external/rust/crates/uuid pdk remote-review=android
+/external/rust/crates/vmm_vhost pdk remote-review=android
+/external/rust/crates/vsock pdk remote-review=android
+/external/rust/crates/walkdir pdk remote-review=android
+/external/rust/crates/weak-table pdk remote-review=android
+/external/rust/crates/which pdk remote-review=android
+/external/rust/crates/zip pdk remote-review=android
+/external/rust/cxx pdk remote-review=android
+/external/ruy pdk remote-review=android
+/external/s2-geometry-library-java pdk remote-review=android
+/external/scapy pdk-fs remote-review=android
+/external/scrypt pdk remote-review=android
+/external/scudo pdk remote-review=android
+/external/seccomp-tests pdk remote-review=android
+/external/selinux pdk remote-review=android
+/external/setupcompat pdk remote-review=android
+/external/setupdesign pdk remote-review=android
+/external/sfntly pdk qcom_msm8x26 remote-review=android
+/external/shaderc/spirv-headers pdk remote-review=android
+/external/shflags pdk remote-review=android
+/external/skia pdk qcom_msm8x26 remote-review=android
+/external/skqp cts pdk remote-review=android
+/external/sl4a pdk remote-review=android
+/external/slf4j pdk remote-review=android
+/external/smali pdk remote-review=android
+/external/snakeyaml pdk remote-review=android
+/external/sonic pdk remote-review=android
+/external/sonivox pdk remote-review=android
+/external/speex pdk remote-review=android
+/external/sqlite pdk remote-review=android
+/external/squashfs-tools pdk remote-review=android
+/external/starlark-go pdk remote-review=android
+/external/strace pdk remote-review=android
+/external/stressapptest pdk remote-review=android
+/external/subsampling-scale-image-view pdk remote-review=android
+/external/swiftshader pdk remote-review=android
+/external/tagsoup pdk remote-review=android
+/external/tcpdump pdk remote-review=android
+/external/tensorflow pdk remote-review=android
+/external/testng pdk remote-review=android
+/external/tflite-support pdk remote-review=android
+/external/timezone-boundary-builder pdk remote-review=android
+/external/tinyalsa pdk remote-review=android
+/external/tinyalsa_new pdk remote-review=android
+/external/tinycompress pdk remote-review=android
+/external/tinyxml2 pdk remote-review=android
+/external/toolchain-utils remote-review=android
+/external/toybox pdk remote-review=android
+/external/tpm2-tss pdk remote-review=android
+/external/tremolo pdk remote-review=android
+/external/turbine pdk remote-review=android
+/external/ukey2 pdk remote-review=android
+/external/unicode pdk remote-review=android
+/external/universal-tween-engine remote-review=android
+/external/usrsctp pdk remote-review=android
+/external/v4l2_codec2 pdk remote-review=android
+/external/vboot_reference pdk-fs vboot remote-review=android
+/external/virglrenderer pdk remote-review=android
+/external/vixl pdk remote-review=android
+/external/vm_tools/p9 pdk remote-review=android
+/external/vogar pdk remote-review=android
+/external/volley pdk remote-review=android
+/external/vulkan-headers pdk remote-review=android
+/external/vulkan-validation-layers pdk remote-review=android
+/external/walt pdk remote-review=android
+/external/wayland pdk remote-review=android
+/external/wayland-protocols pdk remote-review=android
+/external/webp pdk qcom_msm8x26 remote-review=android
+/external/webrtc pdk remote-review=android
+/external/wpa_supplicant_8 pdk remote-review=android
+/external/wycheproof pdk remote-review=android
+/external/xmp_toolkit pdk remote-review=android
+/external/xz-embedded pdk remote-review=android
+/external/xz-java pdk remote-review=android
+/external/yapf vts pdk projectarch remote-review=android
+/external/zlib pdk remote-review=android
+/external/zopfli pdk remote-review=android
+/external/zstd pdk remote-review=android
+/external/zxing pdk remote-review=android
+/frameworks/av pdk remote-review=android
+/frameworks/base pdk-fs pdk-cw-fs remote-review=android
+/frameworks/compile/libbcc pdk remote-review=android
+/frameworks/compile/mclinker pdk remote-review=android
+/frameworks/compile/slang pdk remote-review=android
+/frameworks/ex pdk-fs pdk-cw-fs remote-review=android
+/frameworks/hardware/interfaces pdk remote-review=android
+/frameworks/layoutlib pdk-fs pdk-cw-fs remote-review=android
+/frameworks/libs/modules-utils pdk-fs pdk-cw-fs remote-review=android
+/frameworks/libs/native_bridge_support pdk remote-review=android
+/frameworks/libs/net pdk-fs pdk-cw-fs remote-review=android
+/frameworks/libs/service_entitlement pdk remote-review=android
+/frameworks/libs/systemui pdk-fs pdk-cw-fs remote-review=android
+/frameworks/minikin pdk-fs pdk-cw-fs remote-review=android
+/frameworks/multidex pdk-fs pdk-cw-fs remote-review=android
+/frameworks/native pdk remote-review=android
+/frameworks/opt/bitmap pdk-fs remote-review=android
+/frameworks/opt/calendar pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/car/services pdk-fs remote-review=android
+/frameworks/opt/car/setupwizard pdk remote-review=android
+/frameworks/opt/chips pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/colorpicker pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/localepicker remote-review=android
+/frameworks/opt/net/ethernet pdk-fs remote-review=android
+/frameworks/opt/net/ims pdk-fs pdk-cw-fs frameworks_ims remote-review=android
+/frameworks/opt/net/voip pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/net/wifi pdk remote-review=android
+/frameworks/opt/photoviewer pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/setupwizard pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/telephony pdk remote-review=android
+/frameworks/opt/timezonepicker pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/tv/tvsystem pdk-fs pdk-cw-fs remote-review=android
+/frameworks/opt/vcard pdk-fs pdk-cw-fs remote-review=android
+/frameworks/proto_logging pdk-fs pdk-cw-fs remote-review=android
+/frameworks/rs pdk remote-review=android
+/frameworks/wilhelm pdk-fs pdk-cw-fs remote-review=android
+/hardware/broadcom/libbt pdk remote-review=android
+/hardware/broadcom/wlan broadcom_wlan pdk remote-review=android
+/hardware/google/apf pdk remote-review=android
+/hardware/google/av pdk remote-review=android
+/hardware/google/camera pdk remote-review=android
+/hardware/google/easel easel pdk remote-review=android
+/hardware/google/interfaces pdk remote-review=android
+/hardware/google/pixel generic_fs pixel remote-review=android
+/hardware/google/pixel-sepolicy generic_fs pixel remote-review=android
+/hardware/interfaces pdk remote-review=android
+/hardware/invensense invensense pdk remote-review=android
+/hardware/knowles/athletico/sound_trigger_hal generic_fs coral remote-review=android
+/hardware/libhardware pdk remote-review=android
+/hardware/libhardware_legacy pdk remote-review=android
+/hardware/nxp/nfc pdk remote-review=android
+/hardware/nxp/secure_element pdk remote-review=android
+/hardware/qcom/audio qcom_audio qcom pdk-qcom remote-review=android
+/hardware/qcom/bootctrl pdk-qcom remote-review=android
+/hardware/qcom/bt qcom pdk-qcom remote-review=android
+/hardware/qcom/camera qcom_camera pdk-qcom remote-review=android
+/hardware/qcom/data/ipacfg-mgr qcom pdk-qcom remote-review=android
+/hardware/qcom/display qcom qcom_display pdk-qcom remote-review=android
+/hardware/qcom/gps qcom pdk-qcom qcom_gps remote-review=android
+/hardware/qcom/keymaster qcom qcom_keymaster pdk-qcom remote-review=android
+/hardware/qcom/media qcom pdk-qcom remote-review=android
+/hardware/qcom/msm8960 qcom_msm8960 pdk-qcom remote-review=android
+/hardware/qcom/msm8994 qcom_msm8994 pdk-qcom remote-review=android
+/hardware/qcom/msm8996 qcom_msm8996 pdk-qcom remote-review=android
+/hardware/qcom/msm8x09 qcom_msm8x09 remote-review=android
+/hardware/qcom/msm8x26 qcom_msm8x26 pdk-qcom remote-review=android
+/hardware/qcom/msm8x27 qcom_msm8x27 pdk-qcom remote-review=android
+/hardware/qcom/msm8x84 qcom_msm8x84 pdk-qcom remote-review=android
+/hardware/qcom/power qcom pdk-qcom remote-review=android
+/hardware/qcom/sdm845/bt generic_fs qcom_sdm845 remote-review=android
+/hardware/qcom/sdm845/data/ipacfg-mgr generic_fs vendor qcom_sdm845 remote-review=android
+/hardware/qcom/sdm845/display generic_fs qcom_sdm845 remote-review=android
+/hardware/qcom/sdm845/gps generic_fs qcom_sdm845 remote-review=android
+/hardware/qcom/sdm845/media generic_fs qcom_sdm845 remote-review=android
+/hardware/qcom/sdm845/thermal generic_fs qcom_sdm845 remote-review=android
+/hardware/qcom/sdm845/vr generic_fs qcom_sdm845 remote-review=android
+/hardware/qcom/sm7150/gps qcom_sm7150 remote-review=android
+/hardware/qcom/sm7250/display qcom_sm7250 remote-review=android
+/hardware/qcom/sm7250/gps qcom_sm7250 remote-review=android
+/hardware/qcom/sm7250/media qcom_sm7250 remote-review=android
+/hardware/qcom/sm8150/data/ipacfg-mgr qcom_sm8150 remote-review=android
+/hardware/qcom/sm8150/display qcom_sm8150 remote-review=android
+/hardware/qcom/sm8150/gps qcom_sm8150 remote-review=android
+/hardware/qcom/sm8150/media qcom_sm8150 remote-review=android
+/hardware/qcom/sm8150/thermal qcom_sm8150 remote-review=android
+/hardware/qcom/sm8150/vr qcom_sm8150 remote-review=android
+/hardware/qcom/sm8150p/gps qcom_sm8150p remote-review=android
+/hardware/qcom/wlan qcom_wlan pdk-qcom remote-review=android
+/hardware/ril pdk remote-review=android
+/hardware/samsung/nfc pdk remote-review=android
+/hardware/st/nfc pdk remote-review=android
+/hardware/st/secure_element pdk remote-review=android
+/hardware/st/secure_element2 pdk remote-review=android
+/hardware/ti/am57x pdk remote-review=android
+/libcore pdk remote-review=android
+/libnativehelper pdk remote-review=android
+/packages/apps/BasicSmsReceiver pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/Bluetooth pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/Browser2 pdk-fs remote-review=android
+/packages/apps/Calendar pdk-fs remote-review=android
+/packages/apps/Camera2 pdk-fs remote-review=android
+/packages/apps/Car/Calendar pdk-fs remote-review=android
+/packages/apps/Car/Cluster pdk-fs remote-review=android
+/packages/apps/Car/DebuggingRestrictionController pdk-fs remote-review=android
+/packages/apps/Car/Dialer pdk-fs remote-review=android
+/packages/apps/Car/Hvac pdk-fs remote-review=android
+/packages/apps/Car/LatinIME pdk-fs remote-review=android
+/packages/apps/Car/Launcher pdk-fs remote-review=android
+/packages/apps/Car/LinkViewer pdk-fs remote-review=android
+/packages/apps/Car/LocalMediaPlayer pdk-fs remote-review=android
+/packages/apps/Car/Media pdk-fs remote-review=android
+/packages/apps/Car/Messenger pdk-fs remote-review=android
+/packages/apps/Car/Notification pdk-fs remote-review=android
+/packages/apps/Car/Provision pdk-fs remote-review=android
+/packages/apps/Car/Radio pdk-fs remote-review=android
+/packages/apps/Car/RotaryController pdk-fs remote-review=android
+/packages/apps/Car/Settings pdk-fs remote-review=android
+/packages/apps/Car/SettingsIntelligence pdk-fs remote-review=android
+/packages/apps/Car/SystemUI pdk-fs remote-review=android
+/packages/apps/Car/SystemUpdater pdk-fs remote-review=android
+/packages/apps/Car/libs pdk-fs remote-review=android
+/packages/apps/Car/tests pdk-fs remote-review=android
+/packages/apps/CarrierConfig pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/CellBroadcastReceiver pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/CertInstaller pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/Contacts pdk-fs remote-review=android
+/packages/apps/DeskClock pdk-fs remote-review=android
+/packages/apps/DevCamera pdk remote-review=android
+/packages/apps/Dialer pdk-fs remote-review=android
+/packages/apps/DocumentsUI pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/EmergencyInfo pdk-fs remote-review=android
+/packages/apps/Gallery pdk-fs remote-review=android
+/packages/apps/Gallery2 pdk-fs remote-review=android
+/packages/apps/HTMLViewer pdk-fs remote-review=android
+/packages/apps/ImsServiceEntitlement pdk-fs remote-review=android
+/packages/apps/KeyChain pdk-fs remote-review=android
+/packages/apps/Launcher3 pdk-fs remote-review=android
+/packages/apps/LegacyCamera pdk-fs remote-review=android
+/packages/apps/ManagedProvisioning pdk-fs remote-review=android
+/packages/apps/Messaging pdk-fs remote-review=android
+/packages/apps/Music pdk-fs remote-review=android
+/packages/apps/MusicFX pdk-fs remote-review=android
+/packages/apps/Nfc apps_nfc pdk-fs remote-review=android
+/packages/apps/OnDeviceAppPrediction pdk-fs remote-review=android
+/packages/apps/OneTimeInitializer pdk-fs remote-review=android
+/packages/apps/PhoneCommon pdk-fs pdk-cw-fs remote-review=android
+/packages/apps/Protips pdk-fs remote-review=android
+/packages/apps/Provision pdk-fs remote-review=android
+/packages/apps/QuickAccessWallet pdk-fs remote-review=android
+/packages/apps/QuickSearchBox pdk-fs remote-review=android
+/packages/apps/RemoteProvisioner pdk-fs remote-review=android
+/packages/apps/SafetyRegulatoryInfo pdk-fs remote-review=android
+/packages/apps/SampleLocationAttribution pdk-fs remote-review=android
+/packages/apps/SecureElement pdk-fs apps_se remote-review=android
+/packages/apps/Settings pdk-fs remote-review=android
+/packages/apps/SettingsIntelligence pdk-fs remote-review=android
+/packages/apps/SpareParts pdk-fs remote-review=android
+/packages/apps/Stk apps_stk pdk-fs remote-review=android
+/packages/apps/StorageManager pdk-fs remote-review=android
+/packages/apps/TV pdk remote-review=android
+/packages/apps/Tag pdk-fs remote-review=android
+/packages/apps/Test/connectivity pdk remote-review=android
+/packages/apps/ThemePicker pdk-fs remote-review=android
+/packages/apps/TimeZoneData pdk remote-review=android
+/packages/apps/TimeZoneUpdater pdk remote-review=android
+/packages/apps/Traceur pdk-fs remote-review=android
+/packages/apps/TvSettings pdk-fs remote-review=android
+/packages/apps/UniversalMediaPlayer remote-review=android
+/packages/apps/WallpaperPicker pdk-fs remote-review=android
+/packages/apps/WallpaperPicker2 pdk-fs remote-review=android
+/packages/inputmethods/LatinIME pdk-fs remote-review=android
+/packages/inputmethods/LeanbackIME pdk-fs remote-review=android
+/packages/modules/ArtPrebuilt pdk remote-review=android
+/packages/modules/BootPrebuilt/5.10/arm64 pdk remote-review=android
+/packages/modules/BootPrebuilt/5.4/arm64 pdk remote-review=android
+/packages/modules/CaptivePortalLogin pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/CellBroadcastService pdk remote-review=android
+/packages/modules/Connectivity pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/Cronet pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/DnsResolver pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/ExtServices pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/GeoTZ pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/Gki pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/IPsec pdk remote-review=android
+/packages/modules/ModuleMetadata pdk remote-review=android
+/packages/modules/NetworkPermissionConfig pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/NetworkStack pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/NeuralNetworks pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/Permission pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/RuntimeI18n pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/Scheduling pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/SdkExtensions pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/StatsD pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/TestModule remote-review=android
+/packages/modules/Virtualization pdk remote-review=android
+/packages/modules/Wifi pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/adb pdk remote-review=android
+/packages/modules/common pdk-fs pdk-cw-fs remote-review=android
+/packages/modules/vndk pdk-fs pdk-cw-fs remote-review=android
+/packages/providers/BlockedNumberProvider pdk-fs remote-review=android
+/packages/providers/BookmarkProvider pdk-fs remote-review=android
+/packages/providers/CalendarProvider pdk-fs pdk-cw-fs remote-review=android
+/packages/providers/CallLogProvider pdk-fs remote-review=android
+/packages/providers/ContactsProvider pdk-fs pdk-cw-fs remote-review=android
+/packages/providers/DownloadProvider pdk-fs pdk-cw-fs remote-review=android
+/packages/providers/MediaProvider pdk-fs pdk-cw-fs remote-review=android
+/packages/providers/PartnerBookmarksProvider pdk-fs remote-review=android
+/packages/providers/TelephonyProvider pdk-fs pdk-cw-fs remote-review=android
+/packages/providers/TvProvider pdk-fs remote-review=android
+/packages/providers/UserDictionaryProvider pdk-fs pdk-cw-fs remote-review=android
+/packages/screensavers/Basic pdk-fs remote-review=android
+/packages/screensavers/PhotoTable pdk-fs remote-review=android
+/packages/services/AlternativeNetworkAccess pdk-fs pdk-cw-fs remote-review=android
+/packages/services/BuiltInPrintService pdk-fs pdk-cw-fs remote-review=android
+/packages/services/Car pdk-fs pdk-cw-fs remote-review=android
+/packages/services/Iwlan pdk-fs pdk-cw-fs remote-review=android
+/packages/services/Mms pdk-fs pdk-cw-fs remote-review=android
+/packages/services/Mtp pdk-fs pdk-cw-fs remote-review=android
+/packages/services/Telecomm pdk-fs pdk-cw-fs remote-review=android
+/packages/services/Telephony pdk-fs pdk-cw-fs remote-review=android
+/packages/wallpapers/ImageWallpaper pdk-fs remote-review=android
+/packages/wallpapers/LivePicker pdk-fs remote-review=android
+/pdk pdk remote-review=android
+/platform_testing pdk-fs cts pdk-cw-fs remote-review=android
+/prebuilts/abi-dumps/ndk pdk-fs remote-review=android
+/prebuilts/abi-dumps/platform pdk-fs remote-review=android
+/prebuilts/abi-dumps/vndk pdk-fs remote-review=android
+/prebuilts/android-emulator pdk-fs remote-review=android
+/prebuilts/asuite pdk remote-review=android
+/prebuilts/bazel/darwin-x86_64 darwin pdk remote-review=android
+/prebuilts/bazel/linux-x86_64 pdk linux remote-review=android
+/prebuilts/build-tools pdk remote-review=android
+/prebuilts/bundletool pdk remote-review=android
+/prebuilts/checkcolor pdk remote-review=android
+/prebuilts/checkstyle pdk remote-review=android
+/prebuilts/clang-tools pdk remote-review=android
+/prebuilts/clang/host/darwin-x86 pdk darwin remote-review=android
+/prebuilts/clang/host/linux-x86 pdk remote-review=android
+/prebuilts/cmdline-tools pdk-fs remote-review=android
+/prebuilts/devtools pdk-fs remote-review=android
+/prebuilts/fuchsia_sdk pdk-fs remote-review=android
+/prebuilts/gcc/darwin-x86/aarch64/aarch64-linux-android-4.9 pdk darwin arm remote-review=android
+/prebuilts/gcc/darwin-x86/arm/arm-linux-androideabi-4.9 pdk darwin arm remote-review=android
+/prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1 pdk darwin remote-review=android
+/prebuilts/gcc/darwin-x86/x86/x86_64-linux-android-4.9 pdk darwin x86 remote-review=android
+/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 pdk linux arm remote-review=android
+/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9 pdk linux arm remote-review=android
+/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8 pdk linux remote-review=android
+/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8 pdk-fs remote-review=android
+/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9 pdk linux x86 remote-review=android
+/prebuilts/gdb/darwin-x86 darwin pdk remote-review=android
+/prebuilts/gdb/linux-x86 pdk linux remote-review=android
+/prebuilts/go/darwin-x86 tradefed darwin pdk remote-review=android
+/prebuilts/go/linux-x86 tradefed pdk linux remote-review=android
+/prebuilts/gradle-plugin pdk-fs pdk-cw-fs pdk remote-review=android
+/prebuilts/jdk/jdk11 pdk remote-review=android
+/prebuilts/jdk/jdk8 pdk remote-review=android
+/prebuilts/jdk/jdk9 pdk remote-review=android
+/prebuilts/ktlint pdk remote-review=android
+/prebuilts/manifest-merger pdk remote-review=android
+/prebuilts/maven_repo/android pdk-fs pdk-cw-fs remote-review=android
+/prebuilts/maven_repo/bumptech pdk-fs pdk-cw-fs remote-review=android
+/prebuilts/misc pdk remote-review=android
+/prebuilts/module_sdk/Connectivity pdk remote-review=android
+/prebuilts/module_sdk/IPsec pdk remote-review=android
+/prebuilts/module_sdk/Media pdk remote-review=android
+/prebuilts/module_sdk/MediaProvider pdk remote-review=android
+/prebuilts/module_sdk/Permission pdk remote-review=android
+/prebuilts/module_sdk/Scheduling pdk remote-review=android
+/prebuilts/module_sdk/SdkExtensions pdk remote-review=android
+/prebuilts/module_sdk/StatsD pdk remote-review=android
+/prebuilts/module_sdk/Wifi pdk remote-review=android
+/prebuilts/module_sdk/art pdk remote-review=android
+/prebuilts/module_sdk/conscrypt pdk remote-review=android
+/prebuilts/ndk pdk remote-review=android
+/prebuilts/python/darwin-x86/2.7.5 pdk-fs pdk-cw-fs darwin pdk remote-review=android
+/prebuilts/python/linux-x86/2.7.5 pdk-fs pdk-cw-fs pdk linux remote-review=android
+/prebuilts/qemu-kernel pdk remote-review=android
+/prebuilts/r8 pdk remote-review=android
+/prebuilts/remoteexecution-client pdk remote-review=android
+/prebuilts/runtime pdk remote-review=android
+/prebuilts/rust pdk remote-review=android
+/prebuilts/sdk pdk remote-review=android
+/prebuilts/tools pdk tools remote-review=android
+/prebuilts/vndk/v28 pdk remote-review=android
+/prebuilts/vndk/v29 pdk remote-review=android
+/prebuilts/vndk/v30 pdk remote-review=android
+/sdk pdk-fs pdk-cw-fs remote-review=android
+/system/apex pdk remote-review=android
+/system/bpf pdk remote-review=android
+/system/bpfprogs pdk remote-review=android
+/system/bt pdk remote-review=android
+/system/ca-certificates pdk remote-review=android
+/system/chre pdk remote-review=android
+/system/connectivity/wificond pdk remote-review=android
+/system/core pdk remote-review=android
+/system/extras pdk remote-review=android
+/system/gatekeeper pdk remote-review=android
+/system/gsid pdk remote-review=android
+/system/hardware/interfaces pdk remote-review=android
+/system/hwservicemanager pdk remote-review=android
+/system/incremental_delivery pdk remote-review=android
+/system/iorap pdk remote-review=android
+/system/keymaster pdk remote-review=android
+/system/libartpalette pdk remote-review=android
+/system/libbase pdk remote-review=android
+/system/libfmq pdk remote-review=android
+/system/libhidl pdk remote-review=android
+/system/libhwbinder pdk remote-review=android
+/system/libprocinfo pdk remote-review=android
+/system/libsysprop pdk remote-review=android
+/system/libufdt pdk remote-review=android
+/system/libvintf pdk remote-review=android
+/system/libziparchive pdk remote-review=android
+/system/linkerconfig pdk remote-review=android
+/system/logging pdk remote-review=android
+/system/media pdk remote-review=android
+/system/memory/libdmabufheap pdk remote-review=android
+/system/memory/libion pdk remote-review=android
+/system/memory/libmeminfo pdk remote-review=android
+/system/memory/libmemtrack pdk remote-review=android
+/system/memory/libmemunreachable pdk remote-review=android
+/system/memory/lmkd pdk remote-review=android
+/system/netd pdk remote-review=android
+/system/nfc pdk remote-review=android
+/system/nvram pdk remote-review=android
+/system/security pdk remote-review=android
+/system/sepolicy pdk remote-review=android
+/system/server_configurable_flags pdk remote-review=android
+/system/teeui pdk remote-review=android
+/system/testing/gtest_extras pdk remote-review=android
+/system/timezone pdk remote-review=android
+/system/tools/aidl pdk remote-review=android
+/system/tools/hidl pdk remote-review=android
+/system/tools/mkbootimg pdk remote-review=android
+/system/tools/sysprop pdk remote-review=android
+/system/tools/xsdc pdk remote-review=android
+/system/unwinding pdk remote-review=android
+/system/update_engine pdk remote-review=android
+/system/vold pdk remote-review=android
+/test/app_compat/csuite remote-review=android
+/test/catbox remote-review=android
+/test/cts-root remote-review=android
+/test/framework vts pdk projectarch remote-review=android
+/test/mlts/benchmark pdk remote-review=android
+/test/mlts/models pdk remote-review=android
+/test/mts remote-review=android
+/test/vti/dashboard vts pdk projectarch remote-review=android
+/test/vti/fuzz_test_serving vts pdk projectarch remote-review=android
+/test/vti/test_serving vts pdk projectarch remote-review=android
+/test/vts vts pdk remote-review=android
+/test/vts-testcase/fuzz vts pdk projectarch remote-review=android
+/test/vts-testcase/hal vts pdk remote-review=android
+/test/vts-testcase/hal-trace vts pdk remote-review=android
+/test/vts-testcase/kernel vts pdk remote-review=android
+/test/vts-testcase/nbu vts pdk projectarch remote-review=android
+/test/vts-testcase/performance vts pdk projectarch remote-review=android
+/test/vts-testcase/security vts pdk projectarch remote-review=android
+/test/vts-testcase/vndk vts pdk remote-review=android
+/tools/aadevtools pdk remote-review=android
+/tools/acloud vts tradefed pdk tools projectarch remote-review=android
+/tools/adt/idea notdefault tools remote-review=android
+/tools/apifinder pdk tools remote-review=android
+/tools/apksig tradefed pdk remote-review=android
+/tools/apkzlib tradefed pdk remote-review=android
+/tools/asuite pdk remote-review=android
+/tools/base notdefault tools remote-review=android
+/tools/build notdefault tools remote-review=android
+/tools/carrier_settings tools remote-review=android
+/tools/currysrc pdk remote-review=android
+/tools/dexter pdk-fs tools remote-review=android
+/tools/doc_generation pdk tools remote-review=android
+/tools/external/fat32lib tools remote-review=android
+/tools/external_updater tools remote-review=android
+/tools/idea notdefault tools remote-review=android
+/tools/metalava pdk tools remote-review=android
+/tools/motodev notdefault motodev remote-review=android
+/tools/ndkports pdk remote-review=android
+/tools/repohooks cts tradefed developers pdk tools adt-infra motodev remote-review=android
+/tools/security pdk tools remote-review=android
+/tools/studio/cloud notdefault tools remote-review=android
+/tools/swt notdefault tools remote-review=android
+/tools/test/connectivity pdk remote-review=android
+/tools/test/graphicsbenchmark pdk remote-review=android
+/tools/test/openhst tools remote-review=android
+/tools/tradefederation/prebuilts tradefed pdk remote-review=android
+/tools/treble pdk tools remote-review=android
+/tools/trebuchet pdk-fs cts pdk-cw-fs pdk tools remote-review=android
+/toolchain/benchmark remote-review=android
+/external/llvm-project pdk remote-review=android
+/toolchain/pgo-profiles pdk remote-review=android
+/tools/platform-compat pdk-fs pdk-cw-fs pdk remote-review=android
