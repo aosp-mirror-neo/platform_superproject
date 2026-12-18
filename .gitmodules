@@ -1,0 +1,240 @@
+[submodule "assets/android-studio-ux-assets"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = tools/assets
+	url = ../../assets/android-studio-ux-assets
+[submodule "platform/build/bazel"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = build/bazel
+	url = ../build/bazel
+[submodule "platform/external/crashpad"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = third_party/crashpad
+	url = ../external/crashpad
+[submodule "platform/external/doclava"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/doclava
+	url = ../external/doclava
+[submodule "platform/external/dokka"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = external/dokka
+	url = ../external/dokka
+[submodule "platform/external/gflags"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/gflags
+	url = ../external/gflags
+[submodule "platform/external/ggml-org/llama.cpp"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/vendor/ggml-org/llama.cpp
+	url = ../external/ggml-org/llama.cpp
+[submodule "platform/external/google-breakpad"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = third_party/google-breakpad
+	url = ../external/google-breakpad
+[submodule "platform/external/googletest"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/googletest
+	url = ../external/googletest
+[submodule "platform/external/intellij-plugins"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/intellij-plugins
+	url = ../external/intellij-plugins
+[submodule "platform/external/jarjar"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/jarjar
+	url = ../external/jarjar
+[submodule "platform/external/jetbrains/kotlin"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/jetbrains/kotlin
+	url = ../external/jetbrains/kotlin
+[submodule "platform/external/kkkev/jj-idea"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/vendor/kkkev/jj-idea
+	url = ../external/kkkev/jj-idea
+[submodule "platform/external/modelcontextprotocol/kotlin-sdk"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/vendor/modelcontextprotocol/kotlin-sdk
+	url = ../external/modelcontextprotocol/kotlin-sdk
+[submodule "platform/external/nanopb-c"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/nanopb-c
+	url = ../external/nanopb-c
+[submodule "platform/external/python/absl-py"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/python/absl-py
+	url = ../external/python/absl-py
+[submodule "platform/frameworks/data-binding"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/data-binding
+	url = ../frameworks/data-binding
+[submodule "platform/frameworks/layoutlib"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = frameworks/layoutlib
+	url = ../frameworks/layoutlib
+[submodule "platform/hardware/google/aemu"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = hardware/google/aemu
+	url = ../hardware/google/aemu
+[submodule "platform/prebuilts/bazel/darwin-x86_64"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/bazel/darwin-x86_64
+	url = ../prebuilts/bazel/darwin-x86_64
+[submodule "platform/prebuilts/bazel/linux-arm64"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/bazel/linux-arm64
+	url = ../prebuilts/bazel/linux-arm64
+[submodule "platform/prebuilts/bazel/linux-x86_64"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/bazel/linux-x86_64
+	url = ../prebuilts/bazel/linux-x86_64
+[submodule "platform/prebuilts/bazel/windows-x86_64"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/bazel/windows-x86_64
+	url = ../prebuilts/bazel/windows-x86_64
+[submodule "platform/prebuilts/clang/host/darwin-x86"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/clang/host/darwin-x86
+	url = ../prebuilts/clang/host/darwin-x86
+[submodule "platform/prebuilts/clang/host/linux-arm64"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/clang/host/linux-arm64
+	url = ../prebuilts/clang/host/linux-arm64
+[submodule "platform/prebuilts/clang/host/linux-x86"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/clang/host/linux-x86
+	url = ../prebuilts/clang/host/linux-x86
+[submodule "platform/prebuilts/clang/host/windows-x86"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/clang/host/windows-x86
+	url = ../prebuilts/clang/host/windows-x86
+[submodule "platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8
+	url = ../prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8
+[submodule "platform/prebuilts/python/darwin-x86"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/python/darwin-x86
+	url = ../prebuilts/python/darwin-x86
+[submodule "platform/prebuilts/python/linux-arm64"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/python/linux-arm64
+	url = ../prebuilts/python/linux-arm64
+[submodule "platform/prebuilts/python/linux-x86"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/python/linux-x86
+	url = ../prebuilts/python/linux-x86
+[submodule "platform/prebuilts/python/windows-x86"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/python/windows-x86
+	url = ../prebuilts/python/windows-x86
+[submodule "platform/prebuilts/r8"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/r8
+	url = ../prebuilts/r8
+[submodule "platform/prebuilts/studio/jdk"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/studio/jdk
+	url = ../prebuilts/studio/jdk
+[submodule "platform/prebuilts/studio/layoutlib"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/studio/layoutlib
+	url = ../prebuilts/studio/layoutlib
+[submodule "platform/prebuilts/tools"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = prebuilts/tools
+	url = ../prebuilts/tools
+[submodule "platform/system/logging"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = external/android/system/logging
+	url = ../system/logging
+[submodule "platform/tools/adt/idea"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/adt/idea
+	url = ../tools/adt/idea
+[submodule "platform/tools/analytics-library"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/analytics-library
+	url = ../tools/analytics-library
+[submodule "platform/tools/apksig"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/apksig
+	url = ../tools/apksig
+[submodule "platform/tools/apkzlib"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/apkzlib
+	url = ../tools/apkzlib
+[submodule "platform/tools/base"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/base
+	url = ../tools/base
+[submodule "platform/tools/buildSrc"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/buildSrc
+	url = ../tools/buildSrc
+[submodule "platform/tools/dexter"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = external/dexter
+	url = ../tools/dexter
+[submodule "platform/tools/emulator"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/emulator
+	url = ../tools/emulator
+[submodule "platform/tools/external/bazelbuild-rules-kotlin"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/external/bazelbuild-rules-kotlin
+	url = ../tools/external/bazelbuild-rules-kotlin
+[submodule "platform/tools/external/fat32lib"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/external/fat32lib
+	url = ../tools/external/fat32lib
+[submodule "platform/tools/external/gradle"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	shallow = true
+	path = tools/external/gradle
+	url = ../tools/external/gradle
+[submodule "platform/tools/gradle"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/gradle
+	url = ../tools/gradle
+[submodule "platform/tools/gradle-recipes"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/gradle-recipes
+	url = ../tools/gradle-recipes
+[submodule "platform/tools/idea"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/idea
+	url = ../tools/idea
+[submodule "platform/tools/lightbuild"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/lightbuild
+	url = ../tools/lightbuild
+[submodule "platform/tools/repohooks"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/repohooks
+	url = ../tools/repohooks
+[submodule "platform/tools/studio/google/cloud/testing"]
+	ref = refs/tags/studio-2026.3.2-alpha01
+	path = tools/studio/google/cloud/testing
+	url = ../tools/studio/google/cloud/testing
