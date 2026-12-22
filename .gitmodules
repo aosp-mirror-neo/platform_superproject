@@ -6,10 +6,14 @@
 	ref = androidx-exifinterface-release
 	path = external/abseil-cpp
 	url = ../external/abseil-cpp
-[submodule "platform/external/compose-hero-benchmarks/poxedex-compose"]
+[submodule "platform/external/compose-hero-benchmarks/pokedex-compose"]
 	ref = androidx-exifinterface-release
-	path = external/compose-hero-benchmarks/poxedex-compose
-	url = ../external/compose-hero-benchmarks/poxedex-compose
+	path = external/compose-hero-benchmarks/pokedex-compose
+	url = ../external/compose-hero-benchmarks/pokedex-compose
+[submodule "platform/external/compose-hero-benchmarks/pokedex-views"]
+	ref = androidx-exifinterface-release
+	path = external/compose-hero-benchmarks/pokedex-views
+	url = ../external/compose-hero-benchmarks/pokedex-views
 [submodule "platform/external/icing"]
 	ref = androidx-exifinterface-release
 	path = external/icing
@@ -50,10 +54,18 @@
 	ref = androidx-exifinterface-release
 	path = golden
 	url = ../frameworks/support-golden
+[submodule "platform/prebuilts/androidx/android-cli"]
+	ref = androidx-exifinterface-release
+	path = prebuilts/androidx/android-cli
+	url = ../prebuilts/androidx/android-cli
 [submodule "platform/prebuilts/androidx/chrome-for-testing"]
 	ref = androidx-exifinterface-release
 	path = prebuilts/androidx/chrome-for-testing
 	url = ../prebuilts/androidx/chrome-for-testing
+[submodule "platform/prebuilts/androidx/credentials"]
+	ref = androidx-exifinterface-release
+	path = prebuilts/androidx/credentials
+	url = ../prebuilts/androidx/credentials
 [submodule "platform/prebuilts/androidx/exoplayer"]
 	ref = androidx-exifinterface-release
 	path = prebuilts/androidx/exoplayer
@@ -82,6 +94,10 @@
 	ref = androidx-exifinterface-release
 	path = prebuilts/androidx/traceprocessor
 	url = ../prebuilts/androidx/traceprocessor
+[submodule "platform/prebuilts/androidx/webgpu"]
+	ref = androidx-exifinterface-release
+	path = prebuilts/androidx/webgpu
+	url = ../prebuilts/androidx/webgpu
 [submodule "platform/prebuilts/androidx/xr"]
 	ref = androidx-exifinterface-release
 	path = prebuilts/androidx/xr
@@ -142,14 +158,14 @@
 	ref = androidx-exifinterface-release
 	path = prebuilts/fullsdk-darwin/sources
 	url = ../prebuilts/fullsdk/sources
-[submodule "platform/prebuilts/jdk/jdk17"]
-	ref = androidx-exifinterface-release
-	path = prebuilts/jdk/jdk17
-	url = ../prebuilts/jdk/jdk17
 [submodule "platform/prebuilts/jdk/jdk21"]
 	ref = androidx-exifinterface-release
 	path = prebuilts/jdk/jdk21
 	url = ../prebuilts/jdk/jdk21
+[submodule "platform/prebuilts/jdk/jdk25"]
+	ref = androidx-exifinterface-release
+	path = prebuilts/jdk/jdk25
+	url = ../prebuilts/jdk/jdk25
 [submodule "platform/prebuilts/ninja/darwin-x86"]
 	ref = androidx-exifinterface-release
 	path = prebuilts/fullsdk-darwin/ninja
@@ -178,14 +194,14 @@
 	ref = androidx-exifinterface-release
 	path = tools/repohooks
 	url = ../tools/repohooks
-[submodule "toolchain/prebuilts/ndk-darwin/r27"]
+[submodule "toolchain/prebuilts/ndk-darwin/r30"]
 	ref = androidx-exifinterface-release
-	path = prebuilts/fullsdk-darwin/ndk-bundle
-	url = ../../toolchain/prebuilts/ndk-darwin/r27
-[submodule "toolchain/prebuilts/ndk/r27"]
+	path = prebuilts/fullsdk-darwin/ndk/30.0.16248370
+	url = ../../toolchain/prebuilts/ndk-darwin/r30
+[submodule "toolchain/prebuilts/ndk/r30"]
 	ref = androidx-exifinterface-release
-	path = prebuilts/fullsdk-linux/ndk-bundle
-	url = ../../toolchain/prebuilts/ndk/r27
+	path = prebuilts/fullsdk-linux/ndk/30.0.16248370
+	url = ../../toolchain/prebuilts/ndk/r30
 [submodule "tools/fetch_artifact"]
 	ref = androidx-exifinterface-release
 	path = tools/fetch_artifact
